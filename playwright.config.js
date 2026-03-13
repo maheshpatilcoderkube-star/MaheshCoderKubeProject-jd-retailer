@@ -5,7 +5,7 @@ module.exports = defineConfig({
 
   timeout: 180000,
 
-  testDir: './retailer/test',
+  testDir: './test',
 
   fullyParallel: false,
 
@@ -22,8 +22,7 @@ module.exports = defineConfig({
       testIgnore: /.*\.setup\.spec\.js/,
 
       use: {
-        storageState: 'retailer/auth/auth.json',
-        headless: false
+        storageState: 'auth/auth.json'
       },
     },
 

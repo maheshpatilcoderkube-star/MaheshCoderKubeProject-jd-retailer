@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 
-export async function fetchNewOrders(page) {
+export async function fetchApprovedOrders(page) {
 
   const filePath = path.join(process.cwd(), 'retailer', 'data', 'orderIds.json');
 
@@ -10,11 +10,25 @@ export async function fetchNewOrders(page) {
   await page.getByRole('link', { name: /Customer Orders/i }).click();
   await page.waitForLoadState('networkidle');
 
-  // 👇 New tab instead of Pickup
-  const newTab = page.locator('.nav-tabs').getByText('New');
+  // ---------------- ULTRA-AGGRESSIVE SIDEBAR NEUTRALIZATION ----------------
+  await page.evaluate(() => {
+    const sidebar = document.querySelector('#kt_app_sidebar');
+    const toggle = document.querySelector('#kt_app_sidebar_toggle');
+    if (sidebar) sidebar.style.display = 'none';
+    if (toggle) toggle.style.display = 'none';
+    document.body.setAttribute('data-kt-app-sidebar-minimize', 'on');
+  }).catch(() => { });
 
-  if (await newTab.isVisible()) {
-    await newTab.click();
+  if (page.isClosed()) return;
+
+  await page.mouse.move(1200, 800).catch(() => { });
+  await page.waitForTimeout(500);
+
+  // Click on Approved Tab
+  const approvedTab = page.locator('.nav-tabs').getByText('Approved');
+
+  if (await approvedTab.isVisible()) {
+    await approvedTab.click({ force: true });
   }
 
   // Wait for either orders OR empty message
@@ -24,27 +38,27 @@ export async function fetchNewOrders(page) {
   const emptyMessage = page.getByText(/no matching records|orders not found/i);
 
   if (await emptyMessage.isVisible().catch(() => false)) {
-  console.log('⚠️ No Orders Found');
+    console.log('⚠️ No Orders Found');
 
-  fs.writeFileSync(
-    filePath,
-    JSON.stringify({ orders: [] }, null, 2),
-    'utf-8'
-  );
+    fs.writeFileSync(
+      filePath,
+      JSON.stringify({ orders: [] }, null, 2),
+      'utf-8'
+    );
 
-  return;
+    return;
   }
 
   if (!(await orderLocator.first().isVisible().catch(() => false))) {
-  console.log('⚠️ No Orders Found');
+    console.log('⚠️ No Orders Found');
 
-  fs.writeFileSync(
-    filePath,
-    JSON.stringify({ orders: [] }, null, 2),
-    'utf-8'
-  );
+    fs.writeFileSync(
+      filePath,
+      JSON.stringify({ orders: [] }, null, 2),
+      'utf-8'
+    );
 
-  return;
+    return;
   }
 
   const allOrderIds = [];
