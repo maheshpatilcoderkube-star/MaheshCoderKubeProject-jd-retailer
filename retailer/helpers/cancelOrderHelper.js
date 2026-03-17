@@ -4,7 +4,7 @@ const { expect } = require('@playwright/test');
 
 async function cancelOrders(page) {
 
-  const filePath = path.join(process.cwd(), 'retailer', 'data', 'orderIds.json');
+  const filePath = path.join(__dirname, '..', 'data', 'orderIds.json');
 
   while (true) {
 

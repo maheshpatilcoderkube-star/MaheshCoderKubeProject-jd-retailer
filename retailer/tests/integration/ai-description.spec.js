@@ -1,4 +1,4 @@
-const { generateDescription } = require("../../retailer/helpers/aiHelper");
+const { generateDescription } = require("../../helpers/aiHelper");
 
 async function testConnectivity() {
   console.log("Testing Gemini API connectivity...");

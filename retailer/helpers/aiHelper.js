@@ -1,5 +1,6 @@
+const path = require("path");
 const { GoogleGenerativeAI } = require("@google/generative-ai");
-require("dotenv").config();
+require("dotenv").config({ path: path.join(__dirname, "..", ".env") });
 
 // Ensure the API key is available
 const apiKey = process.env.GEMINI_API_KEY;

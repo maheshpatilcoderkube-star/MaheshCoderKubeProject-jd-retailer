@@ -1,4 +1,4 @@
-const downloadImage = require("../../retailer/helpers/imageDownloader");
+const downloadImage = require("../../helpers/imageDownloader");
 const fs = require("fs");
 
 async function test() {

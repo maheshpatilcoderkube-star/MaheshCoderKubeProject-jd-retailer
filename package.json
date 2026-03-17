@@ -1,23 +1,14 @@
 {
-  "name": "jd-retailer-cancelorder",
+  "name": "jd-automation-workspace",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "directories": {
-    "test": "tests"
-  },
+  "private": true,
+  "description": "Workspace runner for frontend and retailer automation suites",
   "scripts": {
-    "test": "playwright test"
+    "test": "npm run test:retailer && npm run test:frontend",
+    "test:retailer": "npm --prefix retailer test",
+    "test:frontend": "npm --prefix frontend test",
+    "verify:retailer": "npm --prefix retailer run verify:prices"
   },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
-  "type": "commonjs",
-  "devDependencies": {
-    "@playwright/test": "^1.58.2"
-  },
-  "dependencies": {
-    "@google/generative-ai": "^0.24.1",
-    "dotenv": "^17.3.1"
-  }
+  "type": "commonjs"
 }

@@ -1,4 +1,4 @@
-const generateProducts = require("./retailer/helpers/productGenerator");
+const generateProducts = require("./helpers/productGenerator");
 const fs = require("fs");
 const path = require("path");
 
@@ -8,7 +8,7 @@ async function verify() {
     try {
         await generateProducts();
         console.log("Products generated successfully.");
-        const filePath = path.join(__dirname, "retailer", "data", "products.json");
+        const filePath = path.join(__dirname, "data", "products.json");
         console.log("Reading products from:", filePath);
         const products = JSON.parse(fs.readFileSync(filePath, "utf-8"));
         console.log("Generated Prices:", products.map(p => p.price));

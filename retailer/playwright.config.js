@@ -5,7 +5,7 @@ module.exports = defineConfig({
 
   timeout: 180000,
 
-  testDir: './test',
+  testDir: './tests',
   testMatch: ['setup/**/*.spec.js', 'automation/**/*.spec.js'],
 
   fullyParallel: false,

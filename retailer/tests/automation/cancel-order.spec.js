@@ -1,6 +1,6 @@
 const { test } = require('@playwright/test');
-const { fetchApprovedOrders } = require('../../retailer/helpers/fetchOrderHelper');
-const { cancelOrders } = require('../../retailer/helpers/cancelOrderHelper');
+const { fetchApprovedOrders } = require('../../helpers/fetchOrderHelper');
+const { cancelOrders } = require('../../helpers/cancelOrderHelper');
 
 test('Fetch and Cancel Orders', async ({ page }) => {
 

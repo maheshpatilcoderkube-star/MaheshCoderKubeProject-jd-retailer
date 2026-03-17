@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "category": "Tshirts",
+    "name": "Acid Wash Streetwear T-Shirt",
+    "description": "Elevate your urban aesthetic with our Acid Wash Streetwear T-Shirt, a must-have for any trendsetter seeking a distinctive edge. This premium T-shirt combines ultimate comfort with a unique vintage-inspired acid wash finish, ensuring you stand out in style. Perfect for daily wear or making a bold statement, it's the ultimate addition to your streetwear collection.",
+    "price": 500,
+    "qty": 50,
+    "brand": "Nike"
+  },
+  {
+    "category": "Shirts",
+    "name": "Striped Business Formal Shirt",
+    "description": "Master professional elegance with our Striped Business Formal Shirt, expertly tailored from premium, breathable fabric for exceptional comfort and a sharp, sophisticated look. This essential piece features a timeless striped pattern, perfect for commanding attention in the boardroom or at any formal event, making it an indispensable addition to your workwear collection.",
+    "price": 5000,
+    "qty": 40,
+    "brand": "Nike"
+  }
+]

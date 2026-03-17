@@ -1,0 +1,19 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "description": "JD Frontend Automation",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test --project=frontend-tests",
+    "login": "playwright test tests/login.setup.spec.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "playwright": "^1.58.2"
+  }
+}

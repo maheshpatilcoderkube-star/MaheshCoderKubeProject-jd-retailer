@@ -12,7 +12,7 @@ const PEXELS_API_KEY = "Xpbu6f565e1irkDj05JPMXYnNJFNv3BBXoG3mO3bEnXny6tD6rmgrHx5
  * @returns {Promise<string>} Path to the downloaded image
  */
 async function downloadImage(name, category) {
-  const tempDir = path.join(process.cwd(), "retailer", "temp");
+  const tempDir = path.join(__dirname, "..", "temp");
   if (!fs.existsSync(tempDir)) {
     fs.mkdirSync(tempDir, { recursive: true });
   }
