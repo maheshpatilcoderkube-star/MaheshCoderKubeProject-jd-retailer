@@ -4,55 +4,57 @@
 - generic [ref=e1]:
   - generic [ref=e2]:
     - generic [ref=e3]:
-      - generic [ref=e7]:
-        - generic [ref=e8]:
-          - link "navdeep@yopmail.com" [ref=e9] [cursor=pointer]:
+      - generic [ref=e6]:
+        - generic [ref=e7]:
+          - link "navdeep@yopmail.com" [ref=e8] [cursor=pointer]:
             - /url: mailto:navdeep@yopmail.com
-            - img [ref=e11]
-            - generic [ref=e14]: navdeep@yopmail.com
-          - link "8511332867" [ref=e15] [cursor=pointer]:
+            - img [ref=e10]
+            - generic [ref=e13]: navdeep@yopmail.com
+          - link "8511332867" [ref=e14] [cursor=pointer]:
             - /url: tel:8511332867
-            - img [ref=e17]
-            - generic [ref=e19]: "8511332867"
-        - generic [ref=e20]: All over India Delivery Available.
-        - generic [ref=e21]:
-          - link "Facebook" [ref=e22] [cursor=pointer]:
+            - img [ref=e16]
+            - generic [ref=e18]: "8511332867"
+        - generic [ref=e19]: All over India Delivery Available.
+        - generic [ref=e20]:
+          - link "Facebook" [ref=e21] [cursor=pointer]:
             - /url: https://www.facebook.com
-            - img [ref=e24]
-            - generic [ref=e26]: Facebook
-          - link "Instagram" [ref=e27] [cursor=pointer]:
+            - img [ref=e23]
+            - generic [ref=e25]: Facebook
+          - link "Instagram" [ref=e26] [cursor=pointer]:
             - /url: https://www.instagram.com
-            - img [ref=e29]
-            - generic [ref=e32]: Instagram
-          - link "X Corp." [ref=e33] [cursor=pointer]:
+            - img [ref=e28]
+            - generic [ref=e31]: Instagram
+          - link "X Corp." [ref=e32] [cursor=pointer]:
             - /url: https://www.x.com
-            - img [ref=e35]
-            - generic [ref=e37]: X Corp.
-      - banner [ref=e39]:
-        - navigation [ref=e40]:
-          - generic [ref=e42]:
-            - link "Home" [ref=e43] [cursor=pointer]:
+            - img [ref=e34]
+            - generic [ref=e36]: X Corp.
+      - banner [ref=e38]:
+        - navigation [ref=e39]:
+          - generic [ref=e41]:
+            - link "Home" [ref=e42] [cursor=pointer]:
               - /url: /
-            - link "Shop" [ref=e44] [cursor=pointer]:
+            - link "Shop" [ref=e43] [cursor=pointer]:
               - /url: /shop
-            - link "Categories" [ref=e45] [cursor=pointer]:
+            - link "Categories" [ref=e44] [cursor=pointer]:
               - /url: /categories
-          - link "Freak Store" [ref=e46] [cursor=pointer]:
+          - link "Freak Store" [ref=e45] [cursor=pointer]:
             - /url: /
-            - img "Freak Store" [ref=e48]
-          - generic [ref=e49]:
-            - generic [ref=e50]:
-              - link "About Us" [ref=e51] [cursor=pointer]:
+            - img "Freak Store" [ref=e47]
+          - generic [ref=e48]:
+            - generic [ref=e49]:
+              - link "About Us" [ref=e50] [cursor=pointer]:
                 - /url: /about
-              - link "Contact Us" [ref=e52] [cursor=pointer]:
+              - link "Contact Us" [ref=e51] [cursor=pointer]:
                 - /url: /contact
-              - link "Track Order" [ref=e53] [cursor=pointer]:
+              - link "Track Order" [ref=e52] [cursor=pointer]:
                 - /url: /track-order
-            - button "Search" [ref=e55] [cursor=pointer]:
-              - img [ref=e56]
-            - button "Profile" [ref=e60] [cursor=pointer]:
-              - img [ref=e61]
-            - img [ref=e66] [cursor=pointer]
+            - button "Search" [ref=e54] [cursor=pointer]:
+              - img [ref=e55]
+            - button "Profile" [ref=e59] [cursor=pointer]:
+              - img [ref=e60]
+            - generic [ref=e64] [cursor=pointer]:
+              - generic [ref=e65]: "1"
+              - img [ref=e66]
     - generic [ref=e71]:
       - main [ref=e72]:
         - navigation "Breadcrumb" [ref=e75]:
@@ -478,7 +480,7 @@
                       - generic [ref=e538]: XXL
                       - generic [ref=e539]: 3XL
                       - generic [ref=e540]: 4XL
-                  - button "Add to Cart" [active] [ref=e542]:
+                  - button "Add to Cart" [ref=e542]:
                     - generic [ref=e543]:
                       - img [ref=e544]
                       - text: Add to Cart
@@ -589,71 +591,698 @@
                     - generic [ref=e685]:
                       - img [ref=e686]
                       - text: Add to Cart
-              - button "Load More" [ref=e691] [cursor=pointer]
-      - contentinfo [ref=e692]:
-        - generic [ref=e694]:
-          - link "Freak Store" [ref=e695] [cursor=pointer]:
+              - generic [ref=e690] [cursor=pointer]:
+                - generic [ref=e691]:
+                  - link "Classic Chambray Utility Shirt" [ref=e693]:
+                    - /url: /products/SKU1773728574115339?variant=S
+                    - img "Classic Chambray Utility Shirt" [ref=e694]
+                  - generic [ref=e695]:
+                    - button "Share on WhatsApp" [ref=e696]:
+                      - img [ref=e697]
+                    - button "icon-wishlist" [ref=e699]:
+                      - img [ref=e700]
+                - generic [ref=e702]:
+                  - generic [ref=e704]:
+                    - heading "Classic Chambray Utility Shirt" [level=3] [ref=e705]
+                    - paragraph [ref=e707]: ₹4500
+                    - generic [ref=e708]:
+                      - generic [ref=e709]: S
+                      - generic [ref=e710]: M
+                      - generic [ref=e711]: L
+                      - generic [ref=e712]: XL
+                      - generic [ref=e713]: XXL
+                      - generic [ref=e714]: 3XL
+                      - generic [ref=e715]: 4XL
+                      - generic [ref=e716]: 5XL
+                  - button "Add to Cart" [ref=e718]:
+                    - generic [ref=e719]:
+                      - img [ref=e720]
+                      - text: Add to Cart
+              - generic [ref=e724] [cursor=pointer]:
+                - generic [ref=e725]:
+                  - link "Stretch Twill Smart-Casual Shirt" [ref=e727]:
+                    - /url: /products/SKU1773728554560875?variant=S
+                    - img "Stretch Twill Smart-Casual Shirt" [ref=e728]
+                  - generic [ref=e729]:
+                    - button "Share on WhatsApp" [ref=e730]:
+                      - img [ref=e731]
+                    - button "icon-wishlist" [ref=e733]:
+                      - img [ref=e734]
+                - generic [ref=e736]:
+                  - generic [ref=e738]:
+                    - heading "Stretch Twill Smart-Casual Shirt" [level=3] [ref=e739]
+                    - paragraph [ref=e741]: ₹3000
+                    - generic [ref=e742]:
+                      - generic [ref=e743]: S
+                      - generic [ref=e744]: M
+                      - generic [ref=e745]: L
+                      - generic [ref=e746]: XL
+                      - generic [ref=e747]: XXL
+                      - generic [ref=e748]: 3XL
+                      - generic [ref=e749]: 4XL
+                      - generic [ref=e750]: 5XL
+                  - button "Add to Cart" [ref=e752]:
+                    - generic [ref=e753]:
+                      - img [ref=e754]
+                      - text: Add to Cart
+              - generic [ref=e758] [cursor=pointer]:
+                - generic [ref=e759]:
+                  - link "Automatic Movement Diver Watch" [ref=e761]:
+                    - /url: /products/SKU1773728534528889
+                    - img "Automatic Movement Diver Watch" [ref=e762]
+                  - generic [ref=e763]:
+                    - button "Share on WhatsApp" [ref=e764]:
+                      - img [ref=e765]
+                    - button "icon-wishlist" [ref=e767]:
+                      - img [ref=e768]
+                - generic [ref=e770]:
+                  - generic [ref=e772]:
+                    - heading "Automatic Movement Diver Watch" [level=3] [ref=e773]
+                    - paragraph [ref=e775]: ₹4500
+                  - button "Add to Cart" [ref=e777]:
+                    - generic [ref=e778]:
+                      - img [ref=e779]
+                      - text: Add to Cart
+              - generic [ref=e783] [cursor=pointer]:
+                - generic [ref=e784]:
+                  - link "Double-Stitch Premium T-Shirt" [ref=e786]:
+                    - /url: /products/SKU177364252357074?variant=S
+                    - img "Double-Stitch Premium T-Shirt" [ref=e787]
+                  - generic [ref=e788]:
+                    - button "Share on WhatsApp" [ref=e789]:
+                      - img [ref=e790]
+                    - button "icon-wishlist" [ref=e792]:
+                      - img [ref=e793]
+                - generic [ref=e795]:
+                  - generic [ref=e797]:
+                    - heading "Double-Stitch Premium T-Shirt" [level=3] [ref=e798]
+                    - paragraph [ref=e800]: ₹3500
+                    - generic [ref=e801]:
+                      - generic [ref=e802]: S
+                      - generic [ref=e803]: M
+                      - generic [ref=e804]: L
+                      - generic [ref=e805]: XL
+                      - generic [ref=e806]: XXL
+                      - generic [ref=e807]: 3XL
+                      - generic [ref=e808]: 4XL
+                  - button "Add to Cart" [ref=e810]:
+                    - generic [ref=e811]:
+                      - img [ref=e812]
+                      - text: Add to Cart
+              - generic [ref=e816] [cursor=pointer]:
+                - generic [ref=e817]:
+                  - link "Lightweight Athletic Sneakers" [ref=e819]:
+                    - /url: /products/SKU1773642511383919?variant=35
+                    - img "Lightweight Athletic Sneakers" [ref=e820]
+                  - generic [ref=e821]:
+                    - button "Share on WhatsApp" [ref=e822]:
+                      - img [ref=e823]
+                    - button "icon-wishlist" [ref=e825]:
+                      - img [ref=e826]
+                - generic [ref=e828]:
+                  - generic [ref=e830]:
+                    - heading "Lightweight Athletic Sneakers" [level=3] [ref=e831]
+                    - paragraph [ref=e833]: ₹2000
+                    - generic [ref=e834]:
+                      - generic [ref=e835]: "35"
+                      - generic [ref=e836]: "36"
+                      - generic [ref=e837]: "37"
+                      - generic [ref=e838]: "38"
+                      - generic [ref=e839]: "39"
+                      - generic [ref=e840]: "40"
+                      - generic [ref=e841]: "41"
+                  - button "Add to Cart" [ref=e843]:
+                    - generic [ref=e844]:
+                      - img [ref=e845]
+                      - text: Add to Cart
+              - generic [ref=e849] [cursor=pointer]:
+                - generic [ref=e850]:
+                  - link "Heavy Duty Canvas Tote" [ref=e852]:
+                    - /url: /products/SKU1773642488497837
+                    - img "Heavy Duty Canvas Tote" [ref=e853]
+                  - generic [ref=e854]:
+                    - button "Share on WhatsApp" [ref=e855]:
+                      - img [ref=e856]
+                    - button "icon-wishlist" [ref=e858]:
+                      - img [ref=e859]
+                - generic [ref=e861]:
+                  - generic [ref=e863]:
+                    - heading "Heavy Duty Canvas Tote" [level=3] [ref=e864]
+                    - paragraph [ref=e866]: ₹2000
+                  - button "Add to Cart" [ref=e868]:
+                    - generic [ref=e869]:
+                      - img [ref=e870]
+                      - text: Add to Cart
+              - generic [ref=e874] [cursor=pointer]:
+                - generic [ref=e875]:
+                  - link "Sleek Professional Briefcase" [ref=e877]:
+                    - /url: /products/SKU1773642477517883
+                    - img "Sleek Professional Briefcase" [ref=e878]
+                  - generic [ref=e879]:
+                    - button "Share on WhatsApp" [ref=e880]:
+                      - img [ref=e881]
+                    - button "icon-wishlist" [ref=e883]:
+                      - img [ref=e884]
+                - generic [ref=e886]:
+                  - generic [ref=e888]:
+                    - heading "Sleek Professional Briefcase" [level=3] [ref=e889]
+                    - paragraph [ref=e891]: ₹3500
+                  - button "Add to Cart" [ref=e893]:
+                    - generic [ref=e894]:
+                      - img [ref=e895]
+                      - text: Add to Cart
+              - generic [ref=e899] [cursor=pointer]:
+                - generic [ref=e900]:
+                  - link "Automatic Movement Diver Watch" [ref=e902]:
+                    - /url: /products/SKU1773642044962418
+                    - img "Automatic Movement Diver Watch" [ref=e903]
+                  - generic [ref=e904]:
+                    - button "Share on WhatsApp" [ref=e905]:
+                      - img [ref=e906]
+                    - button "icon-wishlist" [ref=e908]:
+                      - img [ref=e909]
+                - generic [ref=e911]:
+                  - generic [ref=e913]:
+                    - heading "Automatic Movement Diver Watch" [level=3] [ref=e914]
+                    - paragraph [ref=e916]: ₹4000
+                  - button "Add to Cart" [ref=e918]:
+                    - generic [ref=e919]:
+                      - img [ref=e920]
+                      - text: Add to Cart
+              - generic [ref=e924] [cursor=pointer]:
+                - generic [ref=e925]:
+                  - link "Classic Gold Plate Dress Watch" [ref=e927]:
+                    - /url: /products/SKU1773642029859578
+                    - img "Classic Gold Plate Dress Watch" [ref=e928]
+                  - generic [ref=e929]:
+                    - button "Share on WhatsApp" [ref=e930]:
+                      - img [ref=e931]
+                    - button "icon-wishlist" [ref=e933]:
+                      - img [ref=e934]
+                - generic [ref=e936]:
+                  - generic [ref=e938]:
+                    - heading "Classic Gold Plate Dress Watch" [level=3] [ref=e939]
+                    - paragraph [ref=e941]: ₹5000
+                  - button "Add to Cart" [ref=e943]:
+                    - generic [ref=e944]:
+                      - img [ref=e945]
+                      - text: Add to Cart
+              - generic [ref=e949] [cursor=pointer]:
+                - generic [ref=e950]:
+                  - link "Durable Trail Running Shoes" [ref=e952]:
+                    - /url: /products/SKU1773642017365300?variant=35
+                    - img "Durable Trail Running Shoes" [ref=e953]
+                  - generic [ref=e954]:
+                    - button "Share on WhatsApp" [ref=e955]:
+                      - img [ref=e956]
+                    - button "icon-wishlist" [ref=e958]:
+                      - img [ref=e959]
+                - generic [ref=e961]:
+                  - generic [ref=e963]:
+                    - heading "Durable Trail Running Shoes" [level=3] [ref=e964]
+                    - paragraph [ref=e966]: ₹1500
+                    - generic [ref=e967]:
+                      - generic [ref=e968]: "35"
+                      - generic [ref=e969]: "36"
+                      - generic [ref=e970]: "37"
+                      - generic [ref=e971]: "38"
+                      - generic [ref=e972]: "39"
+                      - generic [ref=e973]: "40"
+                      - generic [ref=e974]: "41"
+                  - button "Add to Cart" [ref=e976]:
+                    - generic [ref=e977]:
+                      - img [ref=e978]
+                      - text: Add to Cart
+              - generic [ref=e982] [cursor=pointer]:
+                - generic [ref=e983]:
+                  - link "Urban Style Messenger Bag" [ref=e985]:
+                    - /url: /products/SKU1773642001535176
+                    - img "Urban Style Messenger Bag" [ref=e986]
+                  - generic [ref=e987]:
+                    - button "Share on WhatsApp" [ref=e988]:
+                      - img [ref=e989]
+                    - button "icon-wishlist" [ref=e991]:
+                      - img [ref=e992]
+                - generic [ref=e994]:
+                  - generic [ref=e996]:
+                    - heading "Urban Style Messenger Bag" [level=3] [ref=e997]
+                    - paragraph [ref=e999]: ₹1500
+                  - button "Add to Cart" [ref=e1001]:
+                    - generic [ref=e1002]:
+                      - img [ref=e1003]
+                      - text: Add to Cart
+              - generic [ref=e1007] [cursor=pointer]:
+                - generic [ref=e1008]:
+                  - link "Classic Suede Loafers" [ref=e1010]:
+                    - /url: /products/SKU1773641652260302?variant=35
+                    - img "Classic Suede Loafers" [ref=e1011]
+                  - generic [ref=e1012]:
+                    - button "Share on WhatsApp" [ref=e1013]:
+                      - img [ref=e1014]
+                    - button "icon-wishlist" [ref=e1016]:
+                      - img [ref=e1017]
+                - generic [ref=e1019]:
+                  - generic [ref=e1021]:
+                    - heading "Classic Suede Loafers" [level=3] [ref=e1022]
+                    - paragraph [ref=e1024]: ₹3000
+                    - generic [ref=e1025]:
+                      - generic [ref=e1026]: "35"
+                      - generic [ref=e1027]: "36"
+                      - generic [ref=e1028]: "37"
+                      - generic [ref=e1029]: "38"
+                      - generic [ref=e1030]: "39"
+                      - generic [ref=e1031]: "40"
+                      - generic [ref=e1032]: "41"
+                  - button "Add to Cart" [ref=e1034]:
+                    - generic [ref=e1035]:
+                      - img [ref=e1036]
+                      - text: Add to Cart
+              - generic [ref=e1040] [cursor=pointer]:
+                - generic [ref=e1041]:
+                  - link "Premium Leather Oxford Shoes" [ref=e1043]:
+                    - /url: /products/SKU1773641642237064?variant=35
+                    - img "Premium Leather Oxford Shoes" [ref=e1044]
+                  - generic [ref=e1045]:
+                    - button "Share on WhatsApp" [ref=e1046]:
+                      - img [ref=e1047]
+                    - button "icon-wishlist" [ref=e1049]:
+                      - img [ref=e1050]
+                - generic [ref=e1052]:
+                  - generic [ref=e1054]:
+                    - heading "Premium Leather OxFo-rd Shoes" [level=3] [ref=e1055]
+                    - paragraph [ref=e1057]: ₹3500
+                    - generic [ref=e1058]:
+                      - generic [ref=e1059]: "35"
+                      - generic [ref=e1060]: "36"
+                      - generic [ref=e1061]: "37"
+                      - generic [ref=e1062]: "38"
+                      - generic [ref=e1063]: "39"
+                      - generic [ref=e1064]: "40"
+                      - generic [ref=e1065]: "41"
+                  - button "Add to Cart" [ref=e1067]:
+                    - generic [ref=e1068]:
+                      - img [ref=e1069]
+                      - text: Add to Cart
+              - generic [ref=e1073] [cursor=pointer]:
+                - generic [ref=e1074]:
+                  - link "Classic Gold Plate Dress Watch" [ref=e1076]:
+                    - /url: /products/SKU1773641631751902
+                    - img "Classic Gold Plate Dress Watch" [ref=e1077]
+                  - generic [ref=e1078]:
+                    - button "Share on WhatsApp" [ref=e1079]:
+                      - img [ref=e1080]
+                    - button "icon-wishlist" [ref=e1082]:
+                      - img [ref=e1083]
+                - generic [ref=e1085]:
+                  - generic [ref=e1087]:
+                    - heading "Classic Gold Plate Dress Watch" [level=3] [ref=e1088]
+                    - paragraph [ref=e1090]: ₹2000
+                  - button "Add to Cart" [ref=e1092]:
+                    - generic [ref=e1093]:
+                      - img [ref=e1094]
+                      - text: Add to Cart
+              - generic [ref=e1098] [cursor=pointer]:
+                - generic [ref=e1099]:
+                  - link "Minimalist Leather Strap Watch" [ref=e1101]:
+                    - /url: /products/SKU1773641621643575
+                    - img "Minimalist Leather Strap Watch" [ref=e1102]
+                  - generic [ref=e1103]:
+                    - button "Share on WhatsApp" [ref=e1104]:
+                      - img [ref=e1105]
+                    - button "icon-wishlist" [ref=e1107]:
+                      - img [ref=e1108]
+                - generic [ref=e1110]:
+                  - generic [ref=e1112]:
+                    - heading "MiNi!malist Leather Strap Watch" [level=3] [ref=e1113]
+                    - paragraph [ref=e1115]: ₹2000
+                  - button "Add to Cart" [ref=e1117]:
+                    - generic [ref=e1118]:
+                      - img [ref=e1119]
+                      - text: Add to Cart
+              - generic [ref=e1123] [cursor=pointer]:
+                - generic [ref=e1124]:
+                  - link "Formal Patent Leather Shoes" [ref=e1126]:
+                    - /url: /products/SKU1773641611241793?variant=35
+                    - img "Formal Patent Leather Shoes" [ref=e1127]
+                  - generic [ref=e1128]:
+                    - button "Share on WhatsApp" [ref=e1129]:
+                      - img [ref=e1130]
+                    - button "icon-wishlist" [ref=e1132]:
+                      - img [ref=e1133]
+                - generic [ref=e1135]:
+                  - generic [ref=e1137]:
+                    - heading "Formal Patent Leather Shoes" [level=3] [ref=e1138]
+                    - paragraph [ref=e1140]: ₹3000
+                    - generic [ref=e1141]:
+                      - generic [ref=e1142]: "35"
+                      - generic [ref=e1143]: "36"
+                      - generic [ref=e1144]: "37"
+                      - generic [ref=e1145]: "38"
+                      - generic [ref=e1146]: "39"
+                      - generic [ref=e1147]: "40"
+                      - generic [ref=e1148]: "41"
+                  - button "Add to Cart" [ref=e1150]:
+                    - generic [ref=e1151]:
+                      - img [ref=e1152]
+                      - text: Add to Cart
+              - generic [ref=e1156] [cursor=pointer]:
+                - generic [ref=e1157]:
+                  - link "Formal Patent Leather Shoes" [ref=e1159]:
+                    - /url: /products/SKU1773476678992796?variant=35
+                    - img "Formal Patent Leather Shoes" [ref=e1160]
+                  - generic [ref=e1161]:
+                    - button "Share on WhatsApp" [ref=e1162]:
+                      - img [ref=e1163]
+                    - button "icon-wishlist" [ref=e1165]:
+                      - img [ref=e1166]
+                - generic [ref=e1168]:
+                  - generic [ref=e1170]:
+                    - heading "Formal Patent Leather Shoes" [level=3] [ref=e1171]
+                    - paragraph [ref=e1173]: ₹999
+                    - generic [ref=e1174]:
+                      - generic [ref=e1175]: "35"
+                      - generic [ref=e1176]: "36"
+                      - generic [ref=e1177]: "37"
+                      - generic [ref=e1178]: "38"
+                      - generic [ref=e1179]: "39"
+                      - generic [ref=e1180]: "40"
+                      - generic [ref=e1181]: "41"
+                  - button "Add to Cart" [ref=e1183]:
+                    - generic [ref=e1184]:
+                      - img [ref=e1185]
+                      - text: Add to Cart
+              - generic [ref=e1189] [cursor=pointer]:
+                - generic [ref=e1190]:
+                  - link "Classic Crew Neck T-Shirt" [ref=e1192]:
+                    - /url: /products/SKU1773141604287293?variant=S
+                    - img "Classic Crew Neck T-Shirt" [ref=e1193]
+                  - generic [ref=e1194]:
+                    - button "Share on WhatsApp" [ref=e1195]:
+                      - img [ref=e1196]
+                    - button "icon-wishlist" [ref=e1198]:
+                      - img [ref=e1199]
+                - generic [ref=e1201]:
+                  - generic [ref=e1203]:
+                    - heading "Classic Crew Neck T-Shirt" [level=3] [ref=e1204]
+                    - paragraph [ref=e1206]: ₹999
+                    - generic [ref=e1207]:
+                      - generic [ref=e1208]: S
+                      - generic [ref=e1209]: M
+                      - generic [ref=e1210]: L
+                      - generic [ref=e1211]: XL
+                      - generic [ref=e1212]: XXL
+                      - generic [ref=e1213]: 3XL
+                      - generic [ref=e1214]: 4XL
+                      - generic [ref=e1215]: 5XL
+                  - button "Add to Cart" [ref=e1217]:
+                    - generic [ref=e1218]:
+                      - img [ref=e1219]
+                      - text: Add to Cart
+              - generic [ref=e1223] [cursor=pointer]:
+                - generic [ref=e1224]:
+                  - link "Slim Fit Formal Dress Shirt" [ref=e1226]:
+                    - /url: /products/SKU1773141590571450?variant=S
+                    - img "Slim Fit Formal Dress Shirt" [ref=e1227]
+                  - generic [ref=e1228]:
+                    - button "Share on WhatsApp" [ref=e1229]:
+                      - img [ref=e1230]
+                    - button "icon-wishlist" [ref=e1232]:
+                      - img [ref=e1233]
+                - generic [ref=e1235]:
+                  - generic [ref=e1237]:
+                    - heading "Slim Fit Formal Dress Shirt" [level=3] [ref=e1238]
+                    - paragraph [ref=e1240]: ₹799
+                    - generic [ref=e1241]:
+                      - generic [ref=e1242]: S
+                      - generic [ref=e1243]: M
+                      - generic [ref=e1244]: L
+                      - generic [ref=e1245]: XL
+                      - generic [ref=e1246]: XXL
+                      - generic [ref=e1247]: 3XL
+                      - generic [ref=e1248]: 4XL
+                      - generic [ref=e1249]: 5XL
+                  - button "Add to Cart" [ref=e1251]:
+                    - generic [ref=e1252]:
+                      - img [ref=e1253]
+                      - text: Add to Cart
+              - generic [ref=e1257] [cursor=pointer]:
+                - generic [ref=e1258]:
+                  - link "Urban Graphic T-Shirt" [ref=e1260]:
+                    - /url: /products/SKU1773140649744976?variant=S
+                    - img "Urban Graphic T-Shirt" [ref=e1261]
+                  - generic [ref=e1262]:
+                    - button "Share on WhatsApp" [ref=e1263]:
+                      - img [ref=e1264]
+                    - button "icon-wishlist" [ref=e1266]:
+                      - img [ref=e1267]
+                - generic [ref=e1269]:
+                  - generic [ref=e1271]:
+                    - heading "Urban Graphic T-Shirt" [level=3] [ref=e1272]
+                    - paragraph [ref=e1274]: ₹999
+                    - generic [ref=e1275]:
+                      - generic [ref=e1276]: S
+                      - generic [ref=e1277]: M
+                      - generic [ref=e1278]: L
+                      - generic [ref=e1279]: XL
+                      - generic [ref=e1280]: XXL
+                      - generic [ref=e1281]: 3XL
+                      - generic [ref=e1282]: 4XL
+                      - generic [ref=e1283]: 5XL
+                  - button "Add to Cart" [ref=e1285]:
+                    - generic [ref=e1286]:
+                      - img [ref=e1287]
+                      - text: Add to Cart
+              - generic [ref=e1291] [cursor=pointer]:
+                - generic [ref=e1292]:
+                  - link "Soft Touch Summer Tee" [ref=e1294]:
+                    - /url: /products/SKU1773132649354847?variant=S
+                    - img "Soft Touch Summer Tee" [ref=e1295]
+                  - generic [ref=e1296]:
+                    - button "Share on WhatsApp" [ref=e1297]:
+                      - img [ref=e1298]
+                    - button "icon-wishlist" [ref=e1300]:
+                      - img [ref=e1301]
+                - generic [ref=e1303]:
+                  - generic [ref=e1305]:
+                    - heading "Soft Touch Summer Tee" [level=3] [ref=e1306]
+                    - paragraph [ref=e1308]: ₹999
+                    - generic [ref=e1309]:
+                      - generic [ref=e1310]: S
+                      - generic [ref=e1311]: M
+                      - generic [ref=e1312]: L
+                      - generic [ref=e1313]: XL
+                      - generic [ref=e1314]: XXL
+                      - generic [ref=e1315]: 3XL
+                      - generic [ref=e1316]: 4XL
+                      - generic [ref=e1317]: 5XL
+                  - button "Add to Cart" [ref=e1319]:
+                    - generic [ref=e1320]:
+                      - img [ref=e1321]
+                      - text: Add to Cart
+              - generic [ref=e1325] [cursor=pointer]:
+                - generic [ref=e1326]:
+                  - link "Premium Linen Casual Shirt" [ref=e1328]:
+                    - /url: /products/SKU1773132634498268?variant=S
+                    - img "Premium Linen Casual Shirt" [ref=e1329]
+                  - generic [ref=e1330]:
+                    - button "Share on WhatsApp" [ref=e1331]:
+                      - img [ref=e1332]
+                    - button "icon-wishlist" [ref=e1334]:
+                      - img [ref=e1335]
+                - generic [ref=e1337]:
+                  - generic [ref=e1339]:
+                    - heading "Premium Linen Casual Shirt" [level=3] [ref=e1340]
+                    - paragraph [ref=e1342]: ₹1999
+                    - generic [ref=e1343]:
+                      - generic [ref=e1344]: S
+                      - generic [ref=e1345]: M
+                      - generic [ref=e1346]: L
+                      - generic [ref=e1347]: XL
+                      - generic [ref=e1348]: XXL
+                      - generic [ref=e1349]: 3XL
+                      - generic [ref=e1350]: 4XL
+                      - generic [ref=e1351]: 5XL
+                  - button "Add to Cart" [ref=e1353]:
+                    - generic [ref=e1354]:
+                      - img [ref=e1355]
+                      - text: Add to Cart
+              - generic [ref=e1359] [cursor=pointer]:
+                - generic [ref=e1360]:
+                  - link "Urban Graphic T-Shirt" [ref=e1362]:
+                    - /url: /products/SKU1773132422696783?variant=S
+                    - img "Urban Graphic T-Shirt" [ref=e1363]
+                  - generic [ref=e1364]:
+                    - button "Share on WhatsApp" [ref=e1365]:
+                      - img [ref=e1366]
+                    - button "icon-wishlist" [ref=e1368]:
+                      - img [ref=e1369]
+                - generic [ref=e1371]:
+                  - generic [ref=e1373]:
+                    - heading "Urban Graphic T-Shirt" [level=3] [ref=e1374]
+                    - paragraph [ref=e1376]: ₹999
+                    - generic [ref=e1377]:
+                      - generic [ref=e1378]: S
+                      - generic [ref=e1379]: M
+                      - generic [ref=e1380]: L
+                      - generic [ref=e1381]: XL
+                      - generic [ref=e1382]: XXL
+                      - generic [ref=e1383]: 3XL
+                      - generic [ref=e1384]: 4XL
+                      - generic [ref=e1385]: 5XL
+                  - button "Add to Cart" [ref=e1387]:
+                    - generic [ref=e1388]:
+                      - img [ref=e1389]
+                      - text: Add to Cart
+              - generic [ref=e1393] [cursor=pointer]:
+                - generic [ref=e1394]:
+                  - link "Classic Oxford Button-Down Shirt" [ref=e1396]:
+                    - /url: /products/SKU1773132396941144?variant=S
+                    - img "Classic Oxford Button-Down Shirt" [ref=e1397]
+                  - generic [ref=e1398]:
+                    - button "Share on WhatsApp" [ref=e1399]:
+                      - img [ref=e1400]
+                    - button "icon-wishlist" [ref=e1402]:
+                      - img [ref=e1403]
+                - generic [ref=e1405]:
+                  - generic [ref=e1407]:
+                    - heading "Classic OXford. Button-Down Shirt" [level=3] [ref=e1408]
+                    - paragraph [ref=e1410]: ₹1999
+                    - generic [ref=e1411]:
+                      - generic [ref=e1412]: S
+                      - generic [ref=e1413]: M
+                      - generic [ref=e1414]: L
+                      - generic [ref=e1415]: XL
+                      - generic [ref=e1416]: XXL
+                      - generic [ref=e1417]: 3XL
+                      - generic [ref=e1418]: 4XL
+                      - generic [ref=e1419]: 5XL
+                  - button "Add to Cart" [ref=e1421]:
+                    - generic [ref=e1422]:
+                      - img [ref=e1423]
+                      - text: Add to Cart
+              - button "Load More" [ref=e1428] [cursor=pointer]
+      - contentinfo [ref=e1429]:
+        - generic [ref=e1431]:
+          - link "Freak Store" [ref=e1432] [cursor=pointer]:
             - /url: /
-            - img "Freak Store" [ref=e697]
-          - generic [ref=e698]:
-            - generic [ref=e699]:
-              - heading "Customer Care" [level=2] [ref=e700]
-              - list [ref=e701]:
-                - listitem [ref=e702]:
-                  - link "navdeep@yopmail.com" [ref=e703] [cursor=pointer]:
+            - img "Freak Store" [ref=e1434]
+          - generic [ref=e1435]:
+            - generic [ref=e1436]:
+              - heading "Customer Care" [level=2] [ref=e1437]
+              - list [ref=e1438]:
+                - listitem [ref=e1439]:
+                  - link "navdeep@yopmail.com" [ref=e1440] [cursor=pointer]:
                     - /url: mailto:navdeep@yopmail.com
-                    - img [ref=e705]
+                    - img [ref=e1442]
                     - text: navdeep@yopmail.com
-                - listitem [ref=e708]:
-                  - link "8511332867" [ref=e709] [cursor=pointer]:
+                - listitem [ref=e1445]:
+                  - link "8511332867" [ref=e1446] [cursor=pointer]:
                     - /url: tel:8511332867
-                    - img [ref=e711]
+                    - img [ref=e1448]
                     - text: "8511332867"
-              - list [ref=e713]:
-                - listitem [ref=e714]: 10:00 AM - 7:00 PM
-                - listitem [ref=e715]: Monday - Saturday
-            - generic [ref=e716]:
-              - heading "Support" [level=2] [ref=e717]
-              - list [ref=e718]:
-                - listitem [ref=e719]:
-                  - link "FAQ" [ref=e720] [cursor=pointer]:
+              - list [ref=e1450]:
+                - listitem [ref=e1451]: 10:00 AM - 7:00 PM
+                - listitem [ref=e1452]: Monday - Saturday
+            - generic [ref=e1453]:
+              - heading "Support" [level=2] [ref=e1454]
+              - list [ref=e1455]:
+                - listitem [ref=e1456]:
+                  - link "FAQ" [ref=e1457] [cursor=pointer]:
                     - /url: /faq
-                - listitem [ref=e721]:
-                  - link "Terms & Conditions" [ref=e722] [cursor=pointer]:
+                - listitem [ref=e1458]:
+                  - link "Terms & Conditions" [ref=e1459] [cursor=pointer]:
                     - /url: /terms-of-use
-                - listitem [ref=e723]:
-                  - link "Privacy Policy" [ref=e724] [cursor=pointer]:
+                - listitem [ref=e1460]:
+                  - link "Privacy Policy" [ref=e1461] [cursor=pointer]:
                     - /url: /privacy-policy
-            - generic [ref=e725]:
-              - heading "Company" [level=2] [ref=e726]
-              - list [ref=e727]:
-                - listitem [ref=e728]:
-                  - link "About Us" [ref=e729] [cursor=pointer]:
+            - generic [ref=e1462]:
+              - heading "Company" [level=2] [ref=e1463]
+              - list [ref=e1464]:
+                - listitem [ref=e1465]:
+                  - link "About Us" [ref=e1466] [cursor=pointer]:
                     - /url: /about
-                - listitem [ref=e730]:
-                  - link "Contact Us" [ref=e731] [cursor=pointer]:
+                - listitem [ref=e1467]:
+                  - link "Contact Us" [ref=e1468] [cursor=pointer]:
                     - /url: /contact
-                - listitem [ref=e732]:
-                  - link "Support" [ref=e733] [cursor=pointer]:
+                - listitem [ref=e1469]:
+                  - link "Support" [ref=e1470] [cursor=pointer]:
                     - /url: /support
-            - generic [ref=e734]:
-              - heading "Social Media" [level=2] [ref=e735]
-              - list [ref=e736]:
-                - listitem [ref=e737]:
-                  - link "Facebook" [ref=e738] [cursor=pointer]:
+            - generic [ref=e1471]:
+              - heading "Social Media" [level=2] [ref=e1472]
+              - list [ref=e1473]:
+                - listitem [ref=e1474]:
+                  - link "Facebook" [ref=e1475] [cursor=pointer]:
                     - /url: https://www.facebook.com
-                    - img [ref=e740]
-                    - generic [ref=e742]: Facebook
-                - listitem [ref=e743]:
-                  - link "Instagram" [ref=e744] [cursor=pointer]:
+                    - img [ref=e1477]
+                    - generic [ref=e1479]: Facebook
+                - listitem [ref=e1480]:
+                  - link "Instagram" [ref=e1481] [cursor=pointer]:
                     - /url: https://www.instagram.com
-                    - img [ref=e746]
-                    - generic [ref=e749]: Instagram
-                - listitem [ref=e750]:
-                  - link "X Corp." [ref=e751] [cursor=pointer]:
+                    - img [ref=e1483]
+                    - generic [ref=e1486]: Instagram
+                - listitem [ref=e1487]:
+                  - link "X Corp." [ref=e1488] [cursor=pointer]:
                     - /url: https://www.x.com
-                    - img [ref=e753]
-                    - generic [ref=e755]: X Corp.
-        - paragraph [ref=e758]: © 2026 Freak Store. All rights reserved.
-  - alert [ref=e759]
+                    - img [ref=e1490]
+                    - generic [ref=e1492]: X Corp.
+        - paragraph [ref=e1495]: © 2026 Freak Store. All rights reserved.
+  - alert [ref=e1496]
+  - iframe [active] [ref=e1501]:
+    - generic [ref=f6e6]:
+      - banner [ref=f6e10]:
+        - img [ref=f6e12] [cursor=pointer]
+        - img "company-logo" [ref=f6e15]
+      - generic [ref=f6e19] [cursor=pointer]:
+        - generic [ref=f6e22]:
+          - text: Order summary
+          - generic [ref=f6e23]: (1 Item)
+        - generic [ref=f6e24]:
+          - text: ₹5000.00
+          - img "toggle icon" [ref=f6e25]
+      - generic [ref=f6e26]:
+        - generic [ref=f6e27]:
+          - generic [ref=f6e28]:
+            - generic [ref=f6e29]: Delivery details
+            - button "Change" [ref=f6e30] [cursor=pointer]
+          - generic [ref=f6e32]:
+            - text: Dakshin Krishnan
+            - generic [ref=f6e33]: other
+          - generic [ref=f6e35]:
+            - text: Plot 559/A25 LB DMart LB Nagar, Metro, Pillar 359, Hyderabad, Telangana, 500074
+            - generic [ref=f6e37]:
+              - img [ref=f6e38]
+              - text: "8511332868"
+              - generic [ref=f6e40]:
+                - img [ref=f6e41]
+                - generic [ref=f6e43]: 8511332868@fastrr.com
+        - generic [ref=f6e45]:
+          - img [ref=f6e46]
+          - generic [ref=f6e47]: Free shipping for you
+        - generic [ref=f6e48]:
+          - generic [ref=f6e49]: Pay via
+          - button "cod-icon Cash on delivery ₹5000.00 arrow" [active] [ref=f6e51] [cursor=pointer]:
+            - generic [ref=f6e52]:
+              - generic [ref=f6e53]:
+                - img "cod-icon" [ref=f6e54]
+                - generic [ref=f6e56]: Cash on delivery
+              - generic [ref=f6e57]:
+                - generic [ref=f6e58]: ₹5000.00
+                - img "arrow" [ref=f6e59]
+        - button "Account" [ref=f6e64] [cursor=pointer]:
+          - generic [ref=f6e65]:
+            - img [ref=f6e67]
+            - generic [ref=f6e70]: Account
+          - img [ref=f6e72]
+      - generic [ref=f6e75]:
+        - generic [ref=f6e76]:
+          - link "T&C" [ref=f6e77] [cursor=pointer]:
+            - /url: https://checkout.shiprocket.in/terms-conditions/
+          - paragraph [ref=f6e78]: "|"
+          - link "Privacy Policy" [ref=f6e79] [cursor=pointer]:
+            - /url: https://www.shiprocket.in/privacy-policy/my-shiprocket/
+          - paragraph [ref=f6e80]: "|"
+          - paragraph [ref=f6e81]: d2b47bb9
+        - generic [ref=f6e82]:
+          - paragraph [ref=f6e83]: Powered By
+          - img "Shiprocket" [ref=f6e84]
 ```

@@ -31,11 +31,18 @@ test('Place order from shop page (random product)', async ({ page }) => {
   expect(orderReady).toBeTruthy();
   await placeOrderBtn.click();
 
-  const checkoutFrame = page.frameLocator('#__uc_iframe');
-  const cashOnDeliveryButton = checkoutFrame.getByRole('button', { name: /cash on delivery/i });
+  const inlineCashOnDeliveryButton = page.getByRole('button', { name: /cash on delivery/i }).first();
+  const iframeCashOnDeliveryButton = page
+    .frameLocator('#__uc_iframe')
+    .getByRole('button', { name: /cash on delivery/i });
 
-  await expect(cashOnDeliveryButton).toBeVisible({ timeout: 30000 });
-  await cashOnDeliveryButton.click();
+  try {
+    await expect(inlineCashOnDeliveryButton).toBeVisible({ timeout: 15000 });
+    await inlineCashOnDeliveryButton.click();
+  } catch {
+    await expect(iframeCashOnDeliveryButton).toBeVisible({ timeout: 30000 });
+    await iframeCashOnDeliveryButton.click();
+  }
 
   const confirmingText = page.getByText(/confirming your order/i);
   const successText = page.getByText(/order placed successfully/i);
