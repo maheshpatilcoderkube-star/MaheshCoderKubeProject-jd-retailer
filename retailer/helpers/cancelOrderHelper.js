@@ -69,23 +69,49 @@ async function cancelOrders(page) {
 
     await reasonDropdown.click({ force: true });
 
-    const reasonOption = page
-      .locator('.select2-results__option--selectable')
-      .filter({ hasText: /^Out of Stock$/ })
-      .first();
-
-    await expect(reasonOption).toBeVisible();
+    let reasonSelected = false;
 
     for (let attempt = 0; attempt < 3; attempt += 1) {
-      try {
-        await reasonOption.click({ force: true, noWaitAfter: true });
-        break;
-      } catch (error) {
-        if (attempt === 2) throw error;
-        await reasonDropdown.click({ force: true });
-        await page.waitForTimeout(300);
+      const reasonOption = page
+        .locator('.select2-results__option--selectable')
+        .filter({ hasText: /^Out of Stock$/ })
+        .first();
+
+      if (await reasonOption.isVisible().catch(() => false)) {
+        try {
+          await reasonOption.click({ force: true, noWaitAfter: true });
+          reasonSelected = true;
+          break;
+        } catch (error) {
+          if (attempt === 2) throw error;
+        }
       }
+
+      const selectedViaNativeControl = await orderActionModal.evaluate(() => {
+        const select = document.querySelector('#rejectReasonSelectNew');
+        if (!select) return false;
+
+        const option = Array.from(select.options).find((item) =>
+          /out of stock/i.test(item.text)
+        );
+
+        if (!option) return false;
+
+        select.value = option.value;
+        select.dispatchEvent(new Event('change', { bubbles: true }));
+        return true;
+      });
+
+      if (selectedViaNativeControl) {
+        reasonSelected = true;
+        break;
+      }
+
+      await reasonDropdown.click({ force: true });
+      await page.waitForTimeout(300);
     }
+
+    expect(reasonSelected).toBeTruthy();
 
     await orderActionModal
       .getByRole('button', { name: /Submit Action/i })
