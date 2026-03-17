@@ -1,7 +1,7 @@
-import fs from 'fs';
-import path from 'path';
+const fs = require('fs');
+const path = require('path');
 
-export async function fetchApprovedOrders(page) {
+async function fetchApprovedOrders(page) {
 
   const filePath = path.join(process.cwd(), 'retailer', 'data', 'orderIds.json');
 
@@ -119,3 +119,7 @@ export async function fetchApprovedOrders(page) {
 
   console.log(`✅ Total New Orders Saved: ${uniqueOrderIds.length}`);
 }
+
+module.exports = {
+  fetchApprovedOrders
+};

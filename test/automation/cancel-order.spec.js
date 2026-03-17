@@ -1,6 +1,6 @@
-import { test } from '@playwright/test';
-import { fetchApprovedOrders } from '../../retailer/helpers/fetchOrderHelper.js';
-import { cancelOrders } from '../../retailer/helpers/cancelOrderHelper.js';
+const { test } = require('@playwright/test');
+const { fetchApprovedOrders } = require('../../retailer/helpers/fetchOrderHelper');
+const { cancelOrders } = require('../../retailer/helpers/cancelOrderHelper');
 
 test('Fetch and Cancel Orders', async ({ page }) => {
 

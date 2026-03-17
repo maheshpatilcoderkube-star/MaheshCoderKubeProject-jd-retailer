@@ -32,8 +32,8 @@ async function generateProducts() {
       category: category.name,
       name: productName,
       description: description,
-      price: Math.floor(Math.random() * 1500) + 500,
-      qty: Math.floor(Math.random() * 20) + 5,
+      price: (Math.floor(Math.random() * 10) + 1) * 500,
+      qty: (Math.floor(Math.random() * 5) + 1) * 10,
       brand: brands[Math.floor(Math.random() * brands.length)]
     });
 

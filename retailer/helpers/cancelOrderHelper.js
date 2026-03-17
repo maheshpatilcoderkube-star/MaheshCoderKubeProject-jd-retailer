@@ -1,8 +1,8 @@
-import fs from 'fs';
-import path from 'path';
-import { expect } from '@playwright/test';
+const fs = require('fs');
+const path = require('path');
+const { expect } = require('@playwright/test');
 
-export async function cancelOrders(page) {
+async function cancelOrders(page) {
 
   const filePath = path.join(process.cwd(), 'retailer', 'data', 'orderIds.json');
 
@@ -95,3 +95,7 @@ export async function cancelOrders(page) {
     console.log(`✅ Order ${ORDER_ID} removed from file`);
   }
 }
+
+module.exports = {
+  cancelOrders
+};
