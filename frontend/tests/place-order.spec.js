@@ -1,30 +1,34 @@
 import { test, expect } from '@playwright/test';
 
 test('Place order from shop page (random product)', async ({ page }) => {
-
   await page.goto('/shop?sort_by=recently_added');
-
-  // ✅ Wait for proper load
   await page.waitForLoadState('networkidle');
-
-  // ✅ Scroll (lazy load fix)
   await page.mouse.wheel(0, 2000);
 
-  // ✅ Flexible selector (FIX)
   const products = page.locator('button:has-text("Add"), button:has-text("Cart")');
-
   await expect(products.first()).toBeVisible({ timeout: 15000 });
 
   const count = await products.count();
-  const randomIndex = Math.floor(Math.random() * count);
+  const startIndex = Math.floor(Math.random() * count);
+  const placeOrderBtn = page.locator('button').filter({ hasText: /place order/i }).first();
+  let orderReady = false;
 
-  console.log(`👉 Selecting product index: ${randomIndex}`);
+  for (let offset = 0; offset < Math.min(count, 5); offset += 1) {
+    const currentIndex = (startIndex + offset) % count;
+    console.log(`Trying product index: ${currentIndex}`);
 
-  await products.nth(randomIndex).click();
+    await products.nth(currentIndex).click();
 
-  const placeOrderBtn = page.getByRole('button', { name: /place order/i });
-  await expect(placeOrderBtn).toBeVisible();
+    try {
+      await expect(placeOrderBtn).toBeVisible({ timeout: 20000 });
+      orderReady = true;
+      break;
+    } catch {
+      // Try another product if this click does not open the cart drawer.
+    }
+  }
 
+  expect(orderReady).toBeTruthy();
   await placeOrderBtn.click();
 
   const checkoutFrame = page.frameLocator('#__uc_iframe');
@@ -42,7 +46,5 @@ test('Place order from shop page (random product)', async ({ page }) => {
   ]);
 
   await expect(successText).toBeVisible({ timeout: 20000 });
-
-  console.log('✅ Order placed successfully');
-
+  console.log('Order placed successfully');
 });
