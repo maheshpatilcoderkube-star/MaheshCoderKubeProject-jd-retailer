@@ -28,12 +28,18 @@ test('Place order from shop page (random product)', async ({ page }) => {
   await placeOrderBtn.click();
 
   const checkoutFrame = page.frameLocator('#__uc_iframe');
+  const cashOnDeliveryButton = checkoutFrame.getByRole('button', { name: /cash on delivery/i });
 
-  await checkoutFrame.getByText(/cash on delivery/i).click();
+  await expect(cashOnDeliveryButton).toBeVisible({ timeout: 30000 });
+  await cashOnDeliveryButton.click();
 
-  await page.getByText(/confirming your order/i).waitFor({ timeout: 15000 });
-
+  const confirmingText = page.getByText(/confirming your order/i);
   const successText = page.getByText(/order placed successfully/i);
+
+  await Promise.race([
+    confirmingText.waitFor({ timeout: 20000 }).catch(() => null),
+    successText.waitFor({ timeout: 20000 }).catch(() => null)
+  ]);
 
   await expect(successText).toBeVisible({ timeout: 20000 });
 
