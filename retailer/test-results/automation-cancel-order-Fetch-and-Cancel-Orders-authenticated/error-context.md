@@ -1,0 +1,329 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - text:  
+      - generic [ref=e8]:
+        - generic [ref=e9]: JD WebnShip
+        - generic [ref=e10]: Retailer
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - link "     Track Your Order" [ref=e15] [cursor=pointer]:
+            - /url: https://retailer.jdwebnship.com/track-order
+            - generic [ref=e16]:
+              - generic [ref=e17]: 
+              - generic: 
+              - generic: 
+              - generic: 
+              - generic: 
+            - text: Track Your Order
+          - link " View Your Site" [ref=e19] [cursor=pointer]:
+            - /url: https://https-freakstore-jdwebnship-com.jdwebnship.com
+            - generic [ref=e20]: 
+            - text: View Your Site
+        - generic [ref=e22] [cursor=pointer]:
+          - generic [ref=e23]: 
+          - generic [ref=e24]: "8"
+        - generic [ref=e25]:
+          - link "         " [ref=e26] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e27]:
+              - generic [ref=e28]: 
+              - generic: 
+              - generic: 
+              - generic: 
+              - generic: 
+              - generic: 
+              - generic: 
+              - generic: 
+              - generic: 
+              - generic: 
+            - text:  
+          - text:                
+        - generic [ref=e29]:
+          - img "user" [ref=e31] [cursor=pointer]
+          - link "Freak Store" [ref=e32] [cursor=pointer]:
+            - /url: https://retailer.jdwebnship.com/profile/details
+            - generic [ref=e33]: Freak Store
+    - generic [ref=e34]:
+      - text:                                                                    
+      - generic [ref=e35]:
+        - generic [ref=e36]:
+          - generic [ref=e38]:
+            - generic [ref=e39]:
+              - heading "Your Orders" [level=1] [ref=e40]
+              - list [ref=e41]:
+                - listitem [ref=e42]:
+                  - link "Dashboard /" [ref=e43] [cursor=pointer]:
+                    - /url: https://retailer.jdwebnship.com/dashboard
+                - listitem [ref=e44]: Order List
+            - button " Export CSV" [ref=e48] [cursor=pointer]:
+              - generic [ref=e49]: 
+              - text: Export CSV
+          - generic [ref=e51]:
+            - text:   
+            - generic [ref=e52]:
+              - list [ref=e54]:
+                - listitem [ref=e55]:
+                  - link " New 8" [ref=e56] [cursor=pointer]:
+                    - /url: javascript:void(0)
+                    - generic [ref=e57]: 
+                    - text: New
+                    - generic [ref=e58]: "8"
+                - listitem [ref=e59]:
+                  - link " Approved 0" [ref=e60] [cursor=pointer]:
+                    - /url: javascript:void(0)
+                    - generic [ref=e61]: 
+                    - text: Approved
+                    - generic [ref=e62]: "0"
+                - listitem [ref=e63]:
+                  - link " Pickup 0" [ref=e64] [cursor=pointer]:
+                    - /url: javascript:void(0)
+                    - generic [ref=e65]: 
+                    - text: Pickup
+                    - generic [ref=e66]: "0"
+                - listitem [ref=e67]:
+                  - link " In Transit 0" [ref=e68] [cursor=pointer]:
+                    - /url: javascript:void(0)
+                    - generic [ref=e69]: 
+                    - text: In Transit
+                    - generic [ref=e70]: "0"
+                - listitem [ref=e71]:
+                  - link " OFD 0" [ref=e72] [cursor=pointer]:
+                    - /url: javascript:void(0)
+                    - generic [ref=e73]: 
+                    - text: OFD
+                    - generic [ref=e74]: "0"
+                - text: 
+                - listitem [ref=e75]:
+                  - link " Delivered 0" [ref=e76] [cursor=pointer]:
+                    - /url: javascript:void(0)
+                    - generic [ref=e77]: 
+                    - text: Delivered
+                    - generic [ref=e78]: "0"
+                - listitem [ref=e79]:
+                  - link " RTO 1" [ref=e80] [cursor=pointer]:
+                    - /url: javascript:void(0)
+                    - generic [ref=e81]: 
+                    - text: RTO
+                    - generic [ref=e82]: "1"
+                - listitem [ref=e83]:
+                  - link " RTN to Seller 9" [ref=e84] [cursor=pointer]:
+                    - /url: javascript:void(0)
+                    - generic [ref=e85]: 
+                    - text: RTN to Seller
+                    - generic [ref=e86]: "9"
+                - listitem [ref=e87]:
+                  - link " Close 0" [ref=e88] [cursor=pointer]:
+                    - /url: javascript:void(0)
+                    - generic [ref=e89]: 
+                    - text: Close
+                    - generic [ref=e90]: "0"
+                - listitem [ref=e91]:
+                  - link " Cancel 552" [ref=e92] [cursor=pointer]:
+                    - /url: javascript:void(0)
+                    - generic [ref=e93]: 
+                    - text: Cancel
+                    - generic [ref=e94]: "552"
+                - listitem [ref=e95]:
+                  - link " Lost 0" [ref=e96] [cursor=pointer]:
+                    - /url: javascript:void(0)
+                    - generic [ref=e97]: 
+                    - text: Lost
+                    - generic [ref=e98]: "0"
+                - listitem [ref=e99]:
+                  - link " Transfer Wholesaler 13" [ref=e100] [cursor=pointer]:
+                    - /url: javascript:void(0)
+                    - generic [ref=e101]: 
+                    - text: Transfer Wholesaler
+                    - generic [ref=e102]: "13"
+                - listitem [ref=e103]:
+                  - link " All 570" [ref=e104] [cursor=pointer]:
+                    - /url: javascript:void(0)
+                    - generic [ref=e105]: 
+                    - text: All
+                    - generic [ref=e106]: "570"
+              - generic [ref=e107]:
+                - text:  
+                - generic [ref=e109]:
+                  - generic [ref=e110]:
+                    - generic [ref=e111]: Order Date Range
+                    - generic [ref=e112]:
+                      - textbox "Select Date Range" [ref=e113]: All Time
+                      - generic [ref=e115]:
+                        - generic [ref=e116]: 
+                        - generic: 
+                        - generic: 
+                        - generic: 
+                        - generic: 
+                        - generic: 
+                  - text:      
+                  - generic [ref=e117]:
+                    - generic [ref=e118]: Payment Mode
+                    - combobox [ref=e119]
+                    - combobox "All Payment Method" [ref=e122] [cursor=pointer]:
+                      - textbox "All Payment Method" [ref=e123]
+                  - button " Clear Filters" [ref=e125] [cursor=pointer]:
+                    - generic [ref=e126]: 
+                    - text: Clear Filters
+                - generic [ref=e127]:
+                  - button "Confirm All" [disabled]
+                  - generic [ref=e129]:
+                    - generic [ref=e131]: 
+                    - textbox "Search Orders..." [ref=e132]: "21365706"
+                    - button "✖" [ref=e133] [cursor=pointer]
+              - generic [ref=e136]:
+                - table [ref=e138]:
+                  - rowgroup [ref=e147]:
+                    - 'row "No. Order Date: Activate to sort Media Order Detail Customer Detail Action" [ref=e148]':
+                      - columnheader [ref=e149]:
+                        - checkbox [ref=e152] [cursor=pointer]
+                      - columnheader "No." [ref=e153]
+                      - 'columnheader "Order Date: Activate to sort" [ref=e154] [cursor=pointer]':
+                        - button "Order Date" [ref=e155]
+                      - columnheader "Media" [ref=e156]
+                      - columnheader "Order Detail" [ref=e157]
+                      - columnheader "Customer Detail" [ref=e158]
+                      - columnheader "Action" [ref=e159]
+                  - rowgroup [ref=e160]:
+                    - 'row "1 Order Date: March 17, 2026 at 06:06 PM Product Image Order Id: 21365706 Product: Minimalist Leather Strap Watch Amount : ₹3,000.00  Qty:1 COD Pending  Name: Dakshin Krishnan  Phone: 8511332868 Alternate Phone: 8511332868 Email: 8511332868@fastrr.com Address: Plot 559/A25 LB DMart LB Nagar, Metro Pillar 359 City: Hyderabad State: Telangana Pin Code: 500074 Action " [ref=e161]':
+                      - cell [ref=e162]:
+                        - checkbox [ref=e165] [cursor=pointer]
+                      - cell "1" [ref=e166]
+                      - 'cell "Order Date: March 17, 2026 at 06:06 PM" [ref=e167]':
+                        - generic [ref=e169]:
+                          - strong [ref=e170]: "Order Date:"
+                          - text: March 17, 2026 at 06:06 PM
+                      - cell "Product Image" [ref=e171]:
+                        - link "Product Image" [ref=e173] [cursor=pointer]:
+                          - /url: javascript:void(0)
+                          - img "Product Image" [ref=e174]
+                      - 'cell "Order Id: 21365706 Product: Minimalist Leather Strap Watch Amount : ₹3,000.00  Qty:1 COD Pending " [ref=e175]':
+                        - generic [ref=e176]:
+                          - generic [ref=e178]:
+                            - strong [ref=e179]: "Order Id:"
+                            - text: "21365706"
+                          - generic [ref=e181]:
+                            - strong [ref=e182]: "Product:"
+                            - text: Minimalist Leather Strap Watch
+                          - generic [ref=e183]:
+                            - generic [ref=e184]:
+                              - strong [ref=e186]: "Amount :"
+                              - generic [ref=e188]: ₹3,000.00
+                            - button "" [ref=e189] [cursor=pointer]:
+                              - generic [ref=e190]: 
+                          - generic [ref=e191]:
+                            - generic [ref=e192]: Qty:1
+                            - generic [ref=e193]: COD
+                            - generic [ref=e194]: Pending
+                            - button "" [ref=e195] [cursor=pointer]:
+                              - generic [ref=e196]: 
+                          - table
+                      - 'cell "Name: Dakshin Krishnan  Phone: 8511332868 Alternate Phone: 8511332868 Email: 8511332868@fastrr.com Address: Plot 559/A25 LB DMart LB Nagar, Metro Pillar 359 City: Hyderabad State: Telangana Pin Code: 500074" [ref=e197]':
+                        - generic [ref=e198]:
+                          - generic [ref=e199]:
+                            - strong [ref=e201]: "Name:"
+                            - generic [ref=e202]: Dakshin Krishnan
+                            - button "" [ref=e203] [cursor=pointer]:
+                              - generic [ref=e204]: 
+                          - generic [ref=e205]:
+                            - strong [ref=e207]: "Phone:"
+                            - generic [ref=e208]: "8511332868"
+                          - generic [ref=e209]:
+                            - strong [ref=e211]: "Alternate Phone:"
+                            - generic [ref=e212]: "8511332868"
+                          - generic [ref=e213]:
+                            - strong [ref=e215]: "Email:"
+                            - generic [ref=e216]: 8511332868@fastrr.com
+                          - generic [ref=e217]:
+                            - strong [ref=e219]: "Address:"
+                            - generic [ref=e220]: Plot 559/A25 LB DMart LB Nagar, Metro Pillar 359
+                          - generic [ref=e221]:
+                            - strong [ref=e223]: "City:"
+                            - generic [ref=e224]: Hyderabad
+                          - generic [ref=e225]:
+                            - strong [ref=e227]: "State:"
+                            - generic [ref=e228]: Telangana
+                          - generic [ref=e229]:
+                            - strong [ref=e231]: "Pin Code:"
+                            - generic [ref=e232]: "500074"
+                      - cell "Action " [ref=e233]:
+                        - generic [ref=e234]:
+                          - button "Action" [ref=e235] [cursor=pointer]
+                          - link "" [ref=e236] [cursor=pointer]:
+                            - /url: https://web.whatsapp.com/send?phone=+918511332868&text=Hello%20Dakshin%20Krishnan%2C%0AThank%20you%20for%20shopping%20with%20Freak%20Store.%0AYour%20order%20status%3A%20pending%0A%F0%9F%86%94%20Order%20ID%3A%2021365706
+                            - generic [ref=e237]: 
+                          - textbox "e.g. abc, 123, xyz" [ref=e239]:
+                            - /placeholder: Add tag (press Enter)
+                  - rowgroup
+                - generic [ref=e240]:
+                  - generic [ref=e241]:
+                    - combobox [ref=e243]:
+                      - option "10"
+                      - option "20" [selected]
+                      - option "50"
+                      - option "100"
+                      - option "200"
+                    - status [ref=e244]: Showing 1 to 1 of 1 records
+                  - navigation "pagination" [ref=e247]:
+                    - list [ref=e248]:
+                      - listitem [ref=e249]:
+                        - link "Previous" [disabled]
+                      - listitem [ref=e250]:
+                        - link "1" [ref=e251] [cursor=pointer]
+                      - listitem [ref=e252]:
+                        - link "Next" [disabled]
+        - generic [ref=e255]:
+          - text: 2026 ©
+          - link "JD WebnShip" [ref=e256] [cursor=pointer]:
+            - /url: "#"
+      - dialog "   Order Action" [active] [ref=e257]:
+        - generic [ref=e258]:
+          - generic [ref=e259]:
+            - heading "   Order Action" [level=5] [ref=e260]:
+              - generic [ref=e262]:
+                - generic [ref=e263]: 
+                - generic: 
+                - generic: 
+              - generic [ref=e264]: Order Action
+            - button "Close" [ref=e265] [cursor=pointer]
+          - generic [ref=e266]:
+            - generic [ref=e267]:
+              - generic [ref=e268]:
+                - text:     
+                - generic [ref=e269]:
+                  - generic [ref=e270]:
+                    - radio " Confirm" [ref=e271] [cursor=pointer]
+                    - generic [ref=e272]: 
+                    - generic [ref=e273]: Confirm
+                  - text:   
+                  - generic [ref=e274]:
+                    - radio " Cancel Order" [checked] [ref=e275] [cursor=pointer]
+                    - generic [ref=e276]: 
+                    - generic [ref=e277]: Cancel Order
+              - text:  
+              - generic [ref=e278]:
+                - heading " Select Reject Reason" [level=5] [ref=e279]:
+                  - generic [ref=e280]: 
+                  - text: Select Reject Reason
+                - generic [ref=e282]:
+                  - generic [ref=e283]: "Choose a reject reason:"
+                  - combobox [ref=e284]
+                  - combobox "-- Select Reason --" [ref=e287] [cursor=pointer]:
+                    - textbox "-- Select Reason --" [ref=e288]
+                  - text: 
+              - text: 
+            - generic [ref=e289]:
+              - button " Close" [ref=e290] [cursor=pointer]:
+                - generic [ref=e291]: 
+                - text: Close
+              - button " Submit Action" [ref=e292] [cursor=pointer]:
+                - generic [ref=e293]: 
+                - text: Submit Action
+      - text:                      * * *                                  *           *   
+  - text:  
+  - generic: Copied to clipboard!
+  - img
+```

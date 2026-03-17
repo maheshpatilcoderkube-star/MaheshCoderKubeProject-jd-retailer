@@ -69,7 +69,23 @@ async function cancelOrders(page) {
 
     await reasonDropdown.click({ force: true });
 
-    await page.getByRole('option', { name: 'Out of Stock' }).click({ force: true, noWaitAfter: true });
+    const reasonOption = page
+      .locator('.select2-results__option--selectable')
+      .filter({ hasText: /^Out of Stock$/ })
+      .first();
+
+    await expect(reasonOption).toBeVisible();
+
+    for (let attempt = 0; attempt < 3; attempt += 1) {
+      try {
+        await reasonOption.click({ force: true, noWaitAfter: true });
+        break;
+      } catch (error) {
+        if (attempt === 2) throw error;
+        await reasonDropdown.click({ force: true });
+        await page.waitForTimeout(300);
+      }
+    }
 
     await orderActionModal
       .getByRole('button', { name: /Submit Action/i })
