@@ -5,7 +5,7 @@ dotenv.config();
 
 export default defineConfig({
   testDir: './tests',
-
+  outputDir: 'test-results',
   timeout: 90000,   // ✅ important
 
   use: {
