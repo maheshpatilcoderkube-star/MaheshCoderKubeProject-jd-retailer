@@ -39,9 +39,9 @@ async function cancelOrders(page) {
     await page.mouse.move(1200, 800).catch(() => { });
     await page.waitForTimeout(500);
 
-    const approvedTab = page.locator('.nav-tabs').getByText('Approved');
-    if (await approvedTab.isVisible()) {
-      await approvedTab.click({ force: true });
+    const newTab = page.locator('.nav-tabs').getByText('New');
+    if (await newTab.isVisible()) {
+      await newTab.click({ force: true });
     }
 
     await page.waitForSelector('#order_search');

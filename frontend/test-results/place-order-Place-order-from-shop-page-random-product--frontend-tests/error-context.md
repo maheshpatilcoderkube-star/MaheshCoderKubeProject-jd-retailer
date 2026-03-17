@@ -1,0 +1,700 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - link "navdeep@yopmail.com" [ref=e9] [cursor=pointer]:
+            - /url: mailto:navdeep@yopmail.com
+            - img [ref=e11]
+            - generic [ref=e14]: navdeep@yopmail.com
+          - link "8511332867" [ref=e15] [cursor=pointer]:
+            - /url: tel:8511332867
+            - img [ref=e17]
+            - generic [ref=e19]: "8511332867"
+        - generic [ref=e20]: All over India Delivery Available.
+        - generic [ref=e21]:
+          - link "Facebook" [ref=e22] [cursor=pointer]:
+            - /url: https://www.facebook.com
+            - img [ref=e24]
+            - generic [ref=e26]: Facebook
+          - link "Instagram" [ref=e27] [cursor=pointer]:
+            - /url: https://www.instagram.com
+            - img [ref=e29]
+            - generic [ref=e32]: Instagram
+          - link "X Corp." [ref=e33] [cursor=pointer]:
+            - /url: https://www.x.com
+            - img [ref=e35]
+            - generic [ref=e37]: X Corp.
+      - generic [ref=e38]:
+        - banner [ref=e39]:
+          - navigation [ref=e40]:
+            - generic [ref=e42]:
+              - link "Home" [ref=e43] [cursor=pointer]:
+                - /url: /
+              - link "Shop" [ref=e44] [cursor=pointer]:
+                - /url: /shop
+              - link "Categories" [ref=e45] [cursor=pointer]:
+                - /url: /categories
+            - link "Freak Store" [ref=e46] [cursor=pointer]:
+              - /url: /
+              - img "Freak Store" [ref=e48]
+            - generic [ref=e49]:
+              - generic [ref=e50]:
+                - link "About Us" [ref=e51] [cursor=pointer]:
+                  - /url: /about
+                - link "Contact Us" [ref=e52] [cursor=pointer]:
+                  - /url: /contact
+                - link "Track Order" [ref=e53] [cursor=pointer]:
+                  - /url: /track-order
+              - button "Search" [ref=e55] [cursor=pointer]:
+                - img [ref=e56]
+              - button "Profile" [ref=e60] [cursor=pointer]:
+                - img [ref=e61]
+              - generic [ref=e65] [cursor=pointer]:
+                - generic [ref=e66]: "1"
+                - img [ref=e67]
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - generic [ref=e74]:
+              - heading "Cart (1)" [level=2] [ref=e75]
+              - button [ref=e76] [cursor=pointer]:
+                - img [ref=e77]
+            - generic [ref=e81]:
+              - img "Lightweight Athletic Sneakers" [ref=e83]
+              - generic [ref=e84]:
+                - generic [ref=e85]:
+                  - paragraph [ref=e86]: Lightweight Athletic Sneakers
+                  - paragraph [ref=e87]: ₹2000
+                - generic [ref=e89]:
+                  - text: "Size:"
+                  - strong [ref=e90]: "35"
+                - generic [ref=e91]:
+                  - generic [ref=e92]:
+                    - button [ref=e93] [cursor=pointer]:
+                      - img [ref=e94]
+                    - generic [ref=e95]: "1"
+                    - button [ref=e97] [cursor=pointer]:
+                      - img [ref=e98]
+                  - button "REMOVE" [ref=e99] [cursor=pointer]
+          - generic [ref=e100]:
+            - button "Processing..." [disabled] [ref=e101] [cursor=pointer]:
+              - generic [ref=e103]: Processing...
+            - button "View Cart" [ref=e104] [cursor=pointer]
+            - link "Continue Shopping" [ref=e105] [cursor=pointer]:
+              - /url: /shop
+    - generic [ref=e107]:
+      - main [ref=e108]:
+        - navigation "Breadcrumb" [ref=e111]:
+          - list [ref=e112]:
+            - listitem [ref=e113]:
+              - link "Home" [ref=e114] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e115]: Shop
+        - generic [ref=e118]:
+          - generic [ref=e120]:
+            - generic [ref=e121]:
+              - generic [ref=e122] [cursor=pointer]:
+                - heading "Category (40)" [level=4] [ref=e123]:
+                  - text: Category
+                  - generic [ref=e124]: (40)
+                - generic [ref=e125]: −
+              - generic [ref=e128]:
+                - generic:
+                  - img
+                - textbox "Search categories..." [ref=e129]
+              - generic [ref=e131]:
+                - generic [ref=e132] [cursor=pointer]:
+                  - checkbox "T-Shirts" [ref=e133]
+                  - generic [ref=e134]: T-Shirts
+                - generic [ref=e135] [cursor=pointer]:
+                  - checkbox "Shirts" [ref=e136]
+                  - generic [ref=e137]: Shirts
+                - generic [ref=e138] [cursor=pointer]:
+                  - checkbox "Hoodies" [ref=e139]
+                  - generic [ref=e140]: Hoodies
+                - generic [ref=e141] [cursor=pointer]:
+                  - checkbox "Men's - Watch" [ref=e142]
+                  - generic [ref=e143]: Men's - Watch
+                - generic [ref=e144] [cursor=pointer]:
+                  - checkbox "Women's - Watch" [ref=e145]
+                  - generic [ref=e146]: Women's - Watch
+                - generic [ref=e147] [cursor=pointer]:
+                  - checkbox "Men's Shoes" [ref=e148]
+                  - generic [ref=e149]: Men's Shoes
+                - generic [ref=e150] [cursor=pointer]:
+                  - checkbox "Luxury Watch" [ref=e151]
+                  - generic [ref=e152]: Luxury Watch
+                - generic [ref=e153] [cursor=pointer]:
+                  - checkbox "Cargos" [ref=e154]
+                  - generic [ref=e155]: Cargos
+                - generic [ref=e156] [cursor=pointer]:
+                  - checkbox "Wallets" [ref=e157]
+                  - generic [ref=e158]: Wallets
+                - generic [ref=e159] [cursor=pointer]:
+                  - checkbox "Belt Wallet Combos" [ref=e160]
+                  - generic [ref=e161]: Belt Wallet Combos
+                - generic [ref=e162] [cursor=pointer]:
+                  - checkbox "Caps" [ref=e163]
+                  - generic [ref=e164]: Caps
+                - generic [ref=e165] [cursor=pointer]:
+                  - checkbox "Men's - Sunglasses" [ref=e166]
+                  - generic [ref=e167]: Men's - Sunglasses
+                - generic [ref=e168] [cursor=pointer]:
+                  - checkbox "Women's - Sunglasses" [ref=e169]
+                  - generic [ref=e170]: Women's - Sunglasses
+                - generic [ref=e171] [cursor=pointer]:
+                  - checkbox "Frames" [ref=e172]
+                  - generic [ref=e173]: Frames
+                - generic [ref=e174] [cursor=pointer]:
+                  - checkbox "Women's Shoes" [ref=e175]
+                  - generic [ref=e176]: Women's Shoes
+                - generic [ref=e177] [cursor=pointer]:
+                  - checkbox "Premium Loafers" [ref=e178]
+                  - generic [ref=e179]: Premium Loafers
+                - generic [ref=e180] [cursor=pointer]:
+                  - checkbox "Flip Flops/ Slides" [ref=e181]
+                  - generic [ref=e182]: Flip Flops/ Slides
+                - generic [ref=e183] [cursor=pointer]:
+                  - checkbox "Women's Sandals" [ref=e184]
+                  - generic [ref=e185]: Women's Sandals
+                - generic [ref=e186] [cursor=pointer]:
+                  - checkbox "Men's - Perfumes" [ref=e187]
+                  - generic [ref=e188]: Men's - Perfumes
+                - generic [ref=e189] [cursor=pointer]:
+                  - checkbox "Women's - Perfumes" [ref=e190]
+                  - generic [ref=e191]: Women's - Perfumes
+                - generic [ref=e192] [cursor=pointer]:
+                  - checkbox "Combo/Gift Perfume Set" [ref=e193]
+                  - generic [ref=e194]: Combo/Gift Perfume Set
+                - generic [ref=e195] [cursor=pointer]:
+                  - checkbox "Handbags" [ref=e196]
+                  - generic [ref=e197]: Handbags
+                - generic [ref=e198] [cursor=pointer]:
+                  - checkbox "Duffel Bags" [ref=e199]
+                  - generic [ref=e200]: Duffel Bags
+                - generic [ref=e201] [cursor=pointer]:
+                  - checkbox "Bagpacks" [ref=e202]
+                  - generic [ref=e203]: Bagpacks
+                - generic [ref=e204] [cursor=pointer]:
+                  - checkbox "Trolley Bags" [ref=e205]
+                  - generic [ref=e206]: Trolley Bags
+                - generic [ref=e207] [cursor=pointer]:
+                  - checkbox "Denims" [ref=e208]
+                  - generic [ref=e209]: Denims
+                - generic [ref=e210] [cursor=pointer]:
+                  - checkbox "Track Pants" [ref=e211]
+                  - generic [ref=e212]: Track Pants
+                - generic [ref=e213] [cursor=pointer]:
+                  - checkbox "Pull Overs" [ref=e214]
+                  - generic [ref=e215]: Pull Overs
+                - generic [ref=e216] [cursor=pointer]:
+                  - checkbox "Trousers" [ref=e217]
+                  - generic [ref=e218]: Trousers
+                - generic [ref=e219] [cursor=pointer]:
+                  - checkbox "Luxury Tracksuits" [ref=e220]
+                  - generic [ref=e221]: Luxury Tracksuits
+                - generic [ref=e222] [cursor=pointer]:
+                  - checkbox "Belts" [ref=e223]
+                  - generic [ref=e224]: Belts
+                - generic [ref=e225] [cursor=pointer]:
+                  - checkbox "Laptop Bags" [ref=e226]
+                  - generic [ref=e227]: Laptop Bags
+                - generic [ref=e228] [cursor=pointer]:
+                  - checkbox "Jeans" [ref=e229]
+                  - generic [ref=e230]: Jeans
+                - generic [ref=e231] [cursor=pointer]:
+                  - checkbox "WOMEN'S TOPS" [ref=e232]
+                  - generic [ref=e233]: WOMEN'S TOPS
+                - generic [ref=e234] [cursor=pointer]:
+                  - checkbox "Stoles" [ref=e235]
+                  - generic [ref=e236]: Stoles
+                - generic [ref=e237] [cursor=pointer]:
+                  - checkbox "Luxury Shoes" [ref=e238]
+                  - generic [ref=e239]: Luxury Shoes
+                - generic [ref=e240] [cursor=pointer]:
+                  - checkbox "Women's Trouser" [ref=e241]
+                  - generic [ref=e242]: Women's Trouser
+                - generic [ref=e243] [cursor=pointer]:
+                  - checkbox "Men's Shorts" [ref=e244]
+                  - generic [ref=e245]: Men's Shorts
+                - generic [ref=e246] [cursor=pointer]:
+                  - checkbox "Premium Sweatshirts" [ref=e247]
+                  - generic [ref=e248]: Premium Sweatshirts
+                - generic [ref=e249] [cursor=pointer]:
+                  - checkbox "Women's Shirts" [ref=e250]
+                  - generic [ref=e251]: Women's Shirts
+            - generic [ref=e252]:
+              - generic [ref=e253] [cursor=pointer]:
+                - heading "Size (29)" [level=4] [ref=e254]:
+                  - text: Size
+                  - generic [ref=e255]: (29)
+                - generic [ref=e256]: +
+              - generic [ref=e257]:
+                - generic [ref=e258] [cursor=pointer]:
+                  - checkbox "S" [ref=e259]
+                  - generic [ref=e260]: S
+                - generic [ref=e261] [cursor=pointer]:
+                  - checkbox "M" [ref=e262]
+                  - generic [ref=e263]: M
+                - generic [ref=e264] [cursor=pointer]:
+                  - checkbox "L" [ref=e265]
+                  - generic [ref=e266]: L
+                - generic [ref=e267] [cursor=pointer]:
+                  - checkbox "XL" [ref=e268]
+                  - generic [ref=e269]: XL
+                - generic [ref=e270] [cursor=pointer]:
+                  - checkbox "XXL" [ref=e271]
+                  - generic [ref=e272]: XXL
+                - generic [ref=e273] [cursor=pointer]:
+                  - checkbox "3XL" [ref=e274]
+                  - generic [ref=e275]: 3XL
+                - generic [ref=e276] [cursor=pointer]:
+                  - checkbox "4XL" [ref=e277]
+                  - generic [ref=e278]: 4XL
+                - generic [ref=e279] [cursor=pointer]:
+                  - checkbox "5XL" [ref=e280]
+                  - generic [ref=e281]: 5XL
+                - generic [ref=e282] [cursor=pointer]:
+                  - checkbox "28" [ref=e283]
+                  - generic [ref=e284]: "28"
+                - generic [ref=e285] [cursor=pointer]:
+                  - checkbox "30" [ref=e286]
+                  - generic [ref=e287]: "30"
+                - generic [ref=e288] [cursor=pointer]:
+                  - checkbox "32" [ref=e289]
+                  - generic [ref=e290]: "32"
+                - generic [ref=e291] [cursor=pointer]:
+                  - checkbox "34" [ref=e292]
+                  - generic [ref=e293]: "34"
+                - generic [ref=e294] [cursor=pointer]:
+                  - checkbox "36" [ref=e295]
+                  - generic [ref=e296]: "36"
+                - generic [ref=e297] [cursor=pointer]:
+                  - checkbox "38" [ref=e298]
+                  - generic [ref=e299]: "38"
+                - generic [ref=e300] [cursor=pointer]:
+                  - checkbox "40" [ref=e301]
+                  - generic [ref=e302]: "40"
+                - generic [ref=e303] [cursor=pointer]:
+                  - checkbox "42" [ref=e304]
+                  - generic [ref=e305]: "42"
+                - generic [ref=e306] [cursor=pointer]:
+                  - checkbox "44" [ref=e307]
+                  - generic [ref=e308]: "44"
+                - generic [ref=e309] [cursor=pointer]:
+                  - checkbox "50" [ref=e310]
+                  - generic [ref=e311]: "50"
+                - generic [ref=e312] [cursor=pointer]:
+                  - checkbox "100" [ref=e313]
+                  - generic [ref=e314]: "100"
+                - generic [ref=e315] [cursor=pointer]:
+                  - checkbox "41" [ref=e316]
+                  - generic [ref=e317]: "41"
+                - generic [ref=e318] [cursor=pointer]:
+                  - checkbox "43" [ref=e319]
+                  - generic [ref=e320]: "43"
+                - generic [ref=e321] [cursor=pointer]:
+                  - checkbox "45" [ref=e322]
+                  - generic [ref=e323]: "45"
+                - generic [ref=e324] [cursor=pointer]:
+                  - checkbox "46" [ref=e325]
+                  - generic [ref=e326]: "46"
+                - generic [ref=e327] [cursor=pointer]:
+                  - checkbox "47" [ref=e328]
+                  - generic [ref=e329]: "47"
+                - generic [ref=e330] [cursor=pointer]:
+                  - checkbox "35" [ref=e331]
+                  - generic [ref=e332]: "35"
+                - generic [ref=e333] [cursor=pointer]:
+                  - checkbox "37" [ref=e334]
+                  - generic [ref=e335]: "37"
+                - generic [ref=e336] [cursor=pointer]:
+                  - checkbox "39" [ref=e337]
+                  - generic [ref=e338]: "39"
+                - generic [ref=e339] [cursor=pointer]:
+                  - checkbox "2XL" [ref=e340]
+                  - generic [ref=e341]: 2XL
+                - generic [ref=e342] [cursor=pointer]:
+                  - checkbox "FREE SIZE" [ref=e343]
+                  - generic [ref=e344]: FREE SIZE
+            - generic [ref=e345]:
+              - heading "Price" [level=4] [ref=e346]
+              - generic [ref=e347]:
+                - generic [ref=e348]:
+                  - slider: "100"
+                  - slider: "49999"
+                - generic [ref=e350]:
+                  - generic [ref=e353]:
+                    - generic:
+                      - generic: ₹
+                    - textbox "100" [ref=e354]
+                  - generic [ref=e357]:
+                    - generic:
+                      - generic: ₹
+                    - textbox "49999" [ref=e358]
+          - generic [ref=e359]:
+            - generic [ref=e362]:
+              - generic [ref=e363]: "Sort By:"
+              - generic [ref=e364]:
+                - combobox [ref=e365]:
+                  - option "Recently Added" [selected]
+                  - option "Price High To Low"
+                  - option "Price Low To High"
+                - generic:
+                  - img
+            - generic [ref=e366]:
+              - generic [ref=e367] [cursor=pointer]:
+                - generic [ref=e368]:
+                  - link "Striped Business Formal Shirt" [ref=e370]:
+                    - /url: /products/SKU1773746287168662?variant=S
+                    - img "Striped Business Formal Shirt" [ref=e371]
+                  - generic [ref=e372]:
+                    - button "Share on WhatsApp" [ref=e373]:
+                      - img [ref=e374]
+                    - button "icon-wishlist" [ref=e376]:
+                      - img [ref=e377]
+                - generic [ref=e379]:
+                  - generic [ref=e381]:
+                    - heading "Str_!ped Business Formal Shirt" [level=3] [ref=e382]
+                    - paragraph [ref=e384]: ₹5000
+                    - generic [ref=e385]:
+                      - generic [ref=e386]: S
+                      - generic [ref=e387]: M
+                      - generic [ref=e388]: L
+                      - generic [ref=e389]: XL
+                      - generic [ref=e390]: XXL
+                      - generic [ref=e391]: 3XL
+                      - generic [ref=e392]: 4XL
+                      - generic [ref=e393]: 5XL
+                  - button "Add to Cart" [ref=e395]:
+                    - generic [ref=e396]:
+                      - img [ref=e397]
+                      - text: Add to Cart
+              - generic [ref=e401] [cursor=pointer]:
+                - generic [ref=e402]:
+                  - link "Acid Wash Streetwear T-Shirt" [ref=e404]:
+                    - /url: /products/SKU1773746261380812?variant=S
+                    - img "Acid Wash Streetwear T-Shirt" [ref=e405]
+                  - generic [ref=e406]:
+                    - button "Share on WhatsApp" [ref=e407]:
+                      - img [ref=e408]
+                    - button "icon-wishlist" [ref=e410]:
+                      - img [ref=e411]
+                - generic [ref=e413]:
+                  - generic [ref=e415]:
+                    - heading "Acid Wash Streetwear T-Shirt" [level=3] [ref=e416]
+                    - paragraph [ref=e418]: ₹500
+                    - generic [ref=e419]:
+                      - generic [ref=e420]: S
+                      - generic [ref=e421]: M
+                      - generic [ref=e422]: L
+                      - generic [ref=e423]: XL
+                      - generic [ref=e424]: XXL
+                      - generic [ref=e425]: 3XL
+                      - generic [ref=e426]: 4XL
+                  - button "Add to Cart" [ref=e428]:
+                    - generic [ref=e429]:
+                      - img [ref=e430]
+                      - text: Add to Cart
+              - generic [ref=e434] [cursor=pointer]:
+                - generic [ref=e435]:
+                  - link "Micro-Print Slim Fit Shirt" [ref=e437]:
+                    - /url: /products/SKU1773742618621144?variant=S
+                    - img "Micro-Print Slim Fit Shirt" [ref=e438]
+                  - generic [ref=e439]:
+                    - button "Share on WhatsApp" [ref=e440]:
+                      - img [ref=e441]
+                    - button "icon-wishlist" [ref=e443]:
+                      - img [ref=e444]
+                - generic [ref=e446]:
+                  - generic [ref=e448]:
+                    - heading "Micro-Print Slim Fit Shirt" [level=3] [ref=e449]
+                    - paragraph [ref=e451]: ₹500
+                    - generic [ref=e452]:
+                      - generic [ref=e453]: S
+                      - generic [ref=e454]: M
+                      - generic [ref=e455]: L
+                      - generic [ref=e456]: XL
+                      - generic [ref=e457]: XXL
+                      - generic [ref=e458]: 3XL
+                      - generic [ref=e459]: 4XL
+                      - generic [ref=e460]: 5XL
+                  - button "Add to Cart" [ref=e462]:
+                    - generic [ref=e463]:
+                      - img [ref=e464]
+                      - text: Add to Cart
+              - generic [ref=e468] [cursor=pointer]:
+                - generic [ref=e469]:
+                  - link "Minimalist Leather Strap Watch" [ref=e471]:
+                    - /url: /products/SKU1773742589322044
+                    - img "Minimalist Leather Strap Watch" [ref=e472]
+                  - generic [ref=e473]:
+                    - button "Share on WhatsApp" [ref=e474]:
+                      - img [ref=e475]
+                    - button "icon-wishlist" [ref=e477]:
+                      - img [ref=e478]
+                - generic [ref=e480]:
+                  - generic [ref=e482]:
+                    - heading "Mi_nI.malist Leather Strap Watch" [level=3] [ref=e483]
+                    - paragraph [ref=e485]: ₹3000
+                  - button "Add to Cart" [ref=e487]:
+                    - generic [ref=e488]:
+                      - img [ref=e489]
+                      - text: Add to Cart
+              - generic [ref=e493] [cursor=pointer]:
+                - generic [ref=e494]:
+                  - link "Sleek Professional Briefcase" [ref=e496]:
+                    - /url: /products/SKU1773742570383259
+                    - img "Sleek Professional Briefcase" [ref=e497]
+                  - generic [ref=e498]:
+                    - button "Share on WhatsApp" [ref=e499]:
+                      - img [ref=e500]
+                    - button "icon-wishlist" [ref=e502]:
+                      - img [ref=e503]
+                - generic [ref=e505]:
+                  - generic [ref=e507]:
+                    - heading "Sleek Professional Briefcase" [level=3] [ref=e508]
+                    - paragraph [ref=e510]: ₹5000
+                  - button "Add to Cart" [ref=e512]:
+                    - generic [ref=e513]:
+                      - img [ref=e514]
+                      - text: Add to Cart
+              - generic [ref=e518] [cursor=pointer]:
+                - generic [ref=e519]:
+                  - link "Urban Style Messenger Bag" [ref=e521]:
+                    - /url: /products/SKU1773728611861900
+                    - img "Urban Style Messenger Bag" [ref=e522]
+                  - generic [ref=e523]:
+                    - button "Share on WhatsApp" [ref=e524]:
+                      - img [ref=e525]
+                    - button "icon-wishlist" [ref=e527]:
+                      - img [ref=e528]
+                - generic [ref=e530]:
+                  - generic [ref=e532]:
+                    - heading "Urban Style Messenger Bag" [level=3] [ref=e533]
+                    - paragraph [ref=e535]: ₹1000
+                  - button "Add to Cart" [ref=e537]:
+                    - generic [ref=e538]:
+                      - img [ref=e539]
+                      - text: Add to Cart
+              - generic [ref=e543] [cursor=pointer]:
+                - generic [ref=e544]:
+                  - link "Durable Trail Running Shoes" [ref=e546]:
+                    - /url: /products/SKU177372859425104?variant=35
+                    - img "Durable Trail Running Shoes" [ref=e547]
+                  - generic [ref=e548]:
+                    - button "Share on WhatsApp" [ref=e549]:
+                      - img [ref=e550]
+                    - button "icon-wishlist" [ref=e552]:
+                      - img [ref=e553]
+                - generic [ref=e555]:
+                  - generic [ref=e557]:
+                    - heading "Durable Trail Running Shoes" [level=3] [ref=e558]
+                    - paragraph [ref=e560]: ₹4500
+                    - generic [ref=e561]:
+                      - generic [ref=e562]: "35"
+                      - generic [ref=e563]: "36"
+                      - generic [ref=e564]: "37"
+                      - generic [ref=e565]: "38"
+                      - generic [ref=e566]: "39"
+                      - generic [ref=e567]: "40"
+                      - generic [ref=e568]: "41"
+                  - button "Add to Cart" [ref=e570]:
+                    - generic [ref=e571]:
+                      - img [ref=e572]
+                      - text: Add to Cart
+              - generic [ref=e576] [cursor=pointer]:
+                - generic [ref=e577]:
+                  - link "Classic Chambray Utility Shirt" [ref=e579]:
+                    - /url: /products/SKU1773728574115339?variant=S
+                    - img "Classic Chambray Utility Shirt" [ref=e580]
+                  - generic [ref=e581]:
+                    - button "Share on WhatsApp" [ref=e582]:
+                      - img [ref=e583]
+                    - button "icon-wishlist" [ref=e585]:
+                      - img [ref=e586]
+                - generic [ref=e588]:
+                  - generic [ref=e590]:
+                    - heading "Classic Chambray Utility Shirt" [level=3] [ref=e591]
+                    - paragraph [ref=e593]: ₹4500
+                    - generic [ref=e594]:
+                      - generic [ref=e595]: S
+                      - generic [ref=e596]: M
+                      - generic [ref=e597]: L
+                      - generic [ref=e598]: XL
+                      - generic [ref=e599]: XXL
+                      - generic [ref=e600]: 3XL
+                      - generic [ref=e601]: 4XL
+                      - generic [ref=e602]: 5XL
+                  - button "Add to Cart" [ref=e604]:
+                    - generic [ref=e605]:
+                      - img [ref=e606]
+                      - text: Add to Cart
+              - generic [ref=e610] [cursor=pointer]:
+                - generic [ref=e611]:
+                  - link "Stretch Twill Smart-Casual Shirt" [ref=e613]:
+                    - /url: /products/SKU1773728554560875?variant=S
+                    - img "Stretch Twill Smart-Casual Shirt" [ref=e614]
+                  - generic [ref=e615]:
+                    - button "Share on WhatsApp" [ref=e616]:
+                      - img [ref=e617]
+                    - button "icon-wishlist" [ref=e619]:
+                      - img [ref=e620]
+                - generic [ref=e622]:
+                  - generic [ref=e624]:
+                    - heading "Stretch Twill Smart-Casual Shirt" [level=3] [ref=e625]
+                    - paragraph [ref=e627]: ₹3000
+                    - generic [ref=e628]:
+                      - generic [ref=e629]: S
+                      - generic [ref=e630]: M
+                      - generic [ref=e631]: L
+                      - generic [ref=e632]: XL
+                      - generic [ref=e633]: XXL
+                      - generic [ref=e634]: 3XL
+                      - generic [ref=e635]: 4XL
+                      - generic [ref=e636]: 5XL
+                  - button "Add to Cart" [ref=e638]:
+                    - generic [ref=e639]:
+                      - img [ref=e640]
+                      - text: Add to Cart
+              - generic [ref=e644] [cursor=pointer]:
+                - generic [ref=e645]:
+                  - link "Automatic Movement Diver Watch" [ref=e647]:
+                    - /url: /products/SKU1773728534528889
+                    - img "Automatic Movement Diver Watch" [ref=e648]
+                  - generic [ref=e649]:
+                    - button "Share on WhatsApp" [ref=e650]:
+                      - img [ref=e651]
+                    - button "icon-wishlist" [ref=e653]:
+                      - img [ref=e654]
+                - generic [ref=e656]:
+                  - generic [ref=e658]:
+                    - heading "Automatic Movement Diver Watch" [level=3] [ref=e659]
+                    - paragraph [ref=e661]: ₹4500
+                  - button "Add to Cart" [ref=e663]:
+                    - generic [ref=e664]:
+                      - img [ref=e665]
+                      - text: Add to Cart
+              - generic [ref=e669] [cursor=pointer]:
+                - generic [ref=e670]:
+                  - link "Double-Stitch Premium T-Shirt" [ref=e672]:
+                    - /url: /products/SKU177364252357074?variant=S
+                    - img "Double-Stitch Premium T-Shirt" [ref=e673]
+                  - generic [ref=e674]:
+                    - button "Share on WhatsApp" [ref=e675]:
+                      - img [ref=e676]
+                    - button "icon-wishlist" [ref=e678]:
+                      - img [ref=e679]
+                - generic [ref=e681]:
+                  - generic [ref=e683]:
+                    - heading "Double-Stitch Premium T-Shirt" [level=3] [ref=e684]
+                    - paragraph [ref=e686]: ₹3500
+                    - generic [ref=e687]:
+                      - generic [ref=e688]: S
+                      - generic [ref=e689]: M
+                      - generic [ref=e690]: L
+                      - generic [ref=e691]: XL
+                      - generic [ref=e692]: XXL
+                      - generic [ref=e693]: 3XL
+                      - generic [ref=e694]: 4XL
+                  - button "Add to Cart" [ref=e696]:
+                    - generic [ref=e697]:
+                      - img [ref=e698]
+                      - text: Add to Cart
+              - generic [ref=e702] [cursor=pointer]:
+                - generic [ref=e703]:
+                  - link "Lightweight Athletic Sneakers" [ref=e705]:
+                    - /url: /products/SKU1773642511383919?variant=35
+                    - img "Lightweight Athletic Sneakers" [ref=e706]
+                  - generic [ref=e707]:
+                    - button "Share on WhatsApp" [ref=e708]:
+                      - img [ref=e709]
+                    - button "icon-wishlist" [ref=e711]:
+                      - img [ref=e712]
+                - generic [ref=e714]:
+                  - generic [ref=e716]:
+                    - heading "Lightweight Athletic Sneakers" [level=3] [ref=e717]
+                    - paragraph [ref=e719]: ₹2000
+                    - generic [ref=e720]:
+                      - generic [ref=e721]: "35"
+                      - generic [ref=e722]: "36"
+                      - generic [ref=e723]: "37"
+                      - generic [ref=e724]: "38"
+                      - generic [ref=e725]: "39"
+                      - generic [ref=e726]: "40"
+                      - generic [ref=e727]: "41"
+                  - button "Add to Cart" [ref=e729]:
+                    - generic [ref=e730]:
+                      - img [ref=e731]
+                      - text: Add to Cart
+              - button "Load More" [ref=e736] [cursor=pointer]
+      - contentinfo [ref=e737]:
+        - generic [ref=e739]:
+          - link "Freak Store" [ref=e740] [cursor=pointer]:
+            - /url: /
+            - img "Freak Store" [ref=e742]
+          - generic [ref=e743]:
+            - generic [ref=e744]:
+              - heading "Customer Care" [level=2] [ref=e745]
+              - list [ref=e746]:
+                - listitem [ref=e747]:
+                  - link "navdeep@yopmail.com" [ref=e748] [cursor=pointer]:
+                    - /url: mailto:navdeep@yopmail.com
+                    - img [ref=e750]
+                    - text: navdeep@yopmail.com
+                - listitem [ref=e753]:
+                  - link "8511332867" [ref=e754] [cursor=pointer]:
+                    - /url: tel:8511332867
+                    - img [ref=e756]
+                    - text: "8511332867"
+              - list [ref=e758]:
+                - listitem [ref=e759]: 10:00 AM - 7:00 PM
+                - listitem [ref=e760]: Monday - Saturday
+            - generic [ref=e761]:
+              - heading "Support" [level=2] [ref=e762]
+              - list [ref=e763]:
+                - listitem [ref=e764]:
+                  - link "FAQ" [ref=e765] [cursor=pointer]:
+                    - /url: /faq
+                - listitem [ref=e766]:
+                  - link "Terms & Conditions" [ref=e767] [cursor=pointer]:
+                    - /url: /terms-of-use
+                - listitem [ref=e768]:
+                  - link "Privacy Policy" [ref=e769] [cursor=pointer]:
+                    - /url: /privacy-policy
+            - generic [ref=e770]:
+              - heading "Company" [level=2] [ref=e771]
+              - list [ref=e772]:
+                - listitem [ref=e773]:
+                  - link "About Us" [ref=e774] [cursor=pointer]:
+                    - /url: /about
+                - listitem [ref=e775]:
+                  - link "Contact Us" [ref=e776] [cursor=pointer]:
+                    - /url: /contact
+                - listitem [ref=e777]:
+                  - link "Support" [ref=e778] [cursor=pointer]:
+                    - /url: /support
+            - generic [ref=e779]:
+              - heading "Social Media" [level=2] [ref=e780]
+              - list [ref=e781]:
+                - listitem [ref=e782]:
+                  - link "Facebook" [ref=e783] [cursor=pointer]:
+                    - /url: https://www.facebook.com
+                    - img [ref=e785]
+                    - generic [ref=e787]: Facebook
+                - listitem [ref=e788]:
+                  - link "Instagram" [ref=e789] [cursor=pointer]:
+                    - /url: https://www.instagram.com
+                    - img [ref=e791]
+                    - generic [ref=e794]: Instagram
+                - listitem [ref=e795]:
+                  - link "X Corp." [ref=e796] [cursor=pointer]:
+                    - /url: https://www.x.com
+                    - img [ref=e798]
+                    - generic [ref=e800]: X Corp.
+        - paragraph [ref=e803]: © 2026 Freak Store. All rights reserved.
+  - alert [ref=e804]
+```

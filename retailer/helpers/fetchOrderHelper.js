@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-async function fetchApprovedOrders(page) {
+async function fetchNewOrders(page) {
 
   const filePath = path.join(__dirname, '..', 'data', 'orderIds.json');
 
@@ -24,11 +24,11 @@ async function fetchApprovedOrders(page) {
   await page.mouse.move(1200, 800).catch(() => { });
   await page.waitForTimeout(500);
 
-  // Click on Approved Tab
-  const approvedTab = page.locator('.nav-tabs').getByText('Approved');
+  // Click on New Tab
+  const newTab = page.locator('.nav-tabs').getByText('New');
 
-  if (await approvedTab.isVisible()) {
-    await approvedTab.click({ force: true });
+  if (await newTab.isVisible()) {
+    await newTab.click({ force: true });
   }
 
   // Wait for either orders OR empty message
@@ -121,5 +121,5 @@ async function fetchApprovedOrders(page) {
 }
 
 module.exports = {
-  fetchApprovedOrders
+  fetchNewOrders
 };

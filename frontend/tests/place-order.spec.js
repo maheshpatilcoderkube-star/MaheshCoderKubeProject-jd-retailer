@@ -27,7 +27,7 @@ test('Place order from shop page (random product)', async ({ page }) => {
 
   await placeOrderBtn.click();
 
-  const checkoutFrame = page.frameLocator('iframe');
+  const checkoutFrame = page.frameLocator('#__uc_iframe');
 
   await checkoutFrame.getByText(/cash on delivery/i).click();
 
