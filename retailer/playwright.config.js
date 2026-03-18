@@ -11,6 +11,10 @@ module.exports = defineConfig({
 
   fullyParallel: false,
 
+  use: {
+    headless: false
+  },
+
   projects: [
 
     {
