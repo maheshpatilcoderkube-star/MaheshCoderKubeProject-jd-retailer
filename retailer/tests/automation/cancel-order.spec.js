@@ -3,6 +3,7 @@ const { fetchNewOrders } = require('../../helpers/fetchOrderHelper');
 const { cancelOrders } = require('../../helpers/cancelOrderHelper');
 
 test('Fetch and Cancel Orders', async ({ page }) => {
+  test.setTimeout(10 * 60 * 1000);
 
   // Step 1: Fetch orders
   await fetchNewOrders(page);

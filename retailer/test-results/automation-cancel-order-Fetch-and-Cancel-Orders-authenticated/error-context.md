@@ -25,7 +25,7 @@
             - text: View Your Site
         - generic [ref=e22] [cursor=pointer]:
           - generic [ref=e23]: 
-          - generic [ref=e24]: "9"
+          - generic [ref=e24]: "10"
         - generic [ref=e25]:
           - link "         " [ref=e26] [cursor=pointer]:
             - /url: "#"
@@ -67,11 +67,11 @@
             - generic [ref=e52]:
               - list [ref=e54]:
                 - listitem [ref=e55]:
-                  - link " New 7" [ref=e56] [cursor=pointer]:
+                  - link " New 6" [ref=e56] [cursor=pointer]:
                     - /url: javascript:void(0)
                     - generic [ref=e57]: 
                     - text: New
-                    - generic [ref=e58]: "7"
+                    - generic [ref=e58]: "6"
                 - listitem [ref=e59]:
                   - link " Approved 0" [ref=e60] [cursor=pointer]:
                     - /url: javascript:void(0)
@@ -122,11 +122,11 @@
                     - text: Close
                     - generic [ref=e90]: "0"
                 - listitem [ref=e91]:
-                  - link " Cancel 554" [ref=e92] [cursor=pointer]:
+                  - link " Cancel 556" [ref=e92] [cursor=pointer]:
                     - /url: javascript:void(0)
                     - generic [ref=e93]: 
                     - text: Cancel
-                    - generic [ref=e94]: "554"
+                    - generic [ref=e94]: "556"
                 - listitem [ref=e95]:
                   - link " Lost 0" [ref=e96] [cursor=pointer]:
                     - /url: javascript:void(0)
@@ -140,11 +140,11 @@
                     - text: Transfer Wholesaler
                     - generic [ref=e102]: "13"
                 - listitem [ref=e103]:
-                  - link " All 571" [ref=e104] [cursor=pointer]:
+                  - link " All 572" [ref=e104] [cursor=pointer]:
                     - /url: javascript:void(0)
                     - generic [ref=e105]: 
                     - text: All
-                    - generic [ref=e106]: "571"
+                    - generic [ref=e106]: "572"
               - generic [ref=e107]:
                 - text:  
                 - generic [ref=e109]:
@@ -172,7 +172,7 @@
                   - button "Confirm All" [disabled]
                   - generic [ref=e129]:
                     - generic [ref=e131]: 
-                    - textbox "Search Orders..." [ref=e132]: "61750522"
+                    - textbox "Search Orders..." [ref=e132]: "87002296"
                     - button "✖" [ref=e133] [cursor=pointer]
               - generic [ref=e136]:
                 - table [ref=e138]:
@@ -188,30 +188,30 @@
                       - columnheader "Customer Detail" [ref=e158]
                       - columnheader "Action" [ref=e159]
                   - rowgroup [ref=e160]:
-                    - 'row "1 Order Date: March 17, 2026 at 06:00 PM Product Image Order Id: 61750522 Product: Luxury Chronograph Watch Amount : ₹1,500.00  Qty:1 COD Pending  Name: Dakshin Krishnan  Phone: 8511332868 Alternate Phone: 8511332868 Email: 8511332868@fastrr.com Address: Plot 559/A25 LB DMart LB Nagar, Metro Pillar 359 City: Hyderabad State: Telangana Pin Code: 500074 Action " [ref=e161]':
+                    - 'row "1 Order Date: March 17, 2026 at 04:50 PM Product Image Order Id: 87002296 Product: Automatic Movement Diver Watch Amount : ₹4,500.00  Qty:1 COD Pending  Name: Dakshin Krishnan  Phone: 8511332868 Alternate Phone: 8511332868 Email: 8511332868@fastrr.com Address: Plot 559/A25 LB DMart LB Nagar, Metro Pillar 359 City: Hyderabad State: Telangana Pin Code: 500074 Action " [ref=e161]':
                       - cell [ref=e162]:
                         - checkbox [ref=e165] [cursor=pointer]
                       - cell "1" [ref=e166]
-                      - 'cell "Order Date: March 17, 2026 at 06:00 PM" [ref=e167]':
+                      - 'cell "Order Date: March 17, 2026 at 04:50 PM" [ref=e167]':
                         - generic [ref=e169]:
                           - strong [ref=e170]: "Order Date:"
-                          - text: March 17, 2026 at 06:00 PM
+                          - text: March 17, 2026 at 04:50 PM
                       - cell "Product Image" [ref=e171]:
                         - link "Product Image" [ref=e173] [cursor=pointer]:
                           - /url: javascript:void(0)
                           - img "Product Image" [ref=e174]
-                      - 'cell "Order Id: 61750522 Product: Luxury Chronograph Watch Amount : ₹1,500.00  Qty:1 COD Pending " [ref=e175]':
+                      - 'cell "Order Id: 87002296 Product: Automatic Movement Diver Watch Amount : ₹4,500.00  Qty:1 COD Pending " [ref=e175]':
                         - generic [ref=e176]:
                           - generic [ref=e178]:
                             - strong [ref=e179]: "Order Id:"
-                            - text: "61750522"
+                            - text: "87002296"
                           - generic [ref=e181]:
                             - strong [ref=e182]: "Product:"
-                            - text: Luxury Chronograph Watch
+                            - text: Automatic Movement Diver Watch
                           - generic [ref=e183]:
                             - generic [ref=e184]:
                               - strong [ref=e186]: "Amount :"
-                              - generic [ref=e188]: ₹1,500.00
+                              - generic [ref=e188]: ₹4,500.00
                             - button "" [ref=e189] [cursor=pointer]:
                               - generic [ref=e190]: 
                           - generic [ref=e191]:
@@ -253,7 +253,7 @@
                         - generic [ref=e234]:
                           - button "Action" [ref=e235] [cursor=pointer]
                           - link "" [ref=e236] [cursor=pointer]:
-                            - /url: https://web.whatsapp.com/send?phone=+918511332868&text=Hello%20Dakshin%20Krishnan%2C%0AThank%20you%20for%20shopping%20with%20Freak%20Store.%0AYour%20order%20status%3A%20pending%0A%F0%9F%86%94%20Order%20ID%3A%2061750522
+                            - /url: https://web.whatsapp.com/send?phone=+918511332868&text=Hello%20Dakshin%20Krishnan%2C%0AThank%20you%20for%20shopping%20with%20Freak%20Store.%0AYour%20order%20status%3A%20pending%0A%F0%9F%86%94%20Order%20ID%3A%2087002296
                             - generic [ref=e237]: 
                           - textbox "e.g. abc, 123, xyz" [ref=e239]:
                             - /placeholder: Add tag (press Enter)
