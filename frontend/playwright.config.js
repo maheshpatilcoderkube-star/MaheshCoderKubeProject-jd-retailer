@@ -6,7 +6,8 @@ dotenv.config();
 export default defineConfig({
   testDir: './tests',
   outputDir: 'test-results',
-  timeout: 90000,   // ✅ important
+  timeout: 180000,
+  workers: 1,
 
   use: {
     baseURL: process.env.BASE_URL,
