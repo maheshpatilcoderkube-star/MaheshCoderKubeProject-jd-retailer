@@ -1,12 +1,12 @@
 const fs = require("fs");
 const path = require("path");
 const categories = require("./categories");
-const { generateDescription } = require("./aiHelper");
+const { generateDescription } = require("../../aiHelper");
 const getRandomProductName = require("./productNames");
 
 async function generateProducts() {
 
-  const filePath = path.join(__dirname, "..", "data", "products.json");
+  const filePath = path.join(__dirname, "..", "..", "..", "data", "products.json");
 
   const brands = ["Nike", "Adidas", "Puma", "Reebok"];
 

@@ -3,7 +3,7 @@ const path = require('path');
 
 async function fetchNewOrders(page) {
 
-  const filePath = path.join(__dirname, '..', 'data', 'orderIds.json');
+  const filePath = path.join(__dirname, '..', '..', 'data', 'orderIds.json');
 
   await page.goto('https://retailer.jdwebnship.com/dashboard');
 

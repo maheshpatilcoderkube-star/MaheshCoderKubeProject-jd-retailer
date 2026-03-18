@@ -52,7 +52,7 @@ async function selectOutOfStockReason(page) {
 
 async function cancelOrders(page) {
 
-  const filePath = path.join(__dirname, '..', 'data', 'orderIds.json');
+  const filePath = path.join(__dirname, '..', '..', 'data', 'orderIds.json');
 
   while (true) {
 

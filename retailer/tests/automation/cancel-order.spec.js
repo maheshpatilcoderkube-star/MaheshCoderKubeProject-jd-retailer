@@ -1,6 +1,6 @@
 const { test } = require('@playwright/test');
-const { fetchNewOrders } = require('../../helpers/fetchOrderHelper');
-const { cancelOrders } = require('../../helpers/cancelOrderHelper');
+const { fetchNewOrders } = require('../../helpers/customerorders/fetchOrderHelper');
+const { cancelOrders } = require('../../helpers/customerorders/cancelOrderHelper');
 
 test('Fetch and Cancel Orders', async ({ page }) => {
   test.setTimeout(10 * 60 * 1000);

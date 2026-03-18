@@ -2,12 +2,12 @@ const fs = require("fs");
 const path = require("path");
 
 const getRandomProductName = require("./productNames");
-const downloadImage = require("./imageDownloader");
+const downloadImage = require("../../imageDownloader");
 const generateProducts = require("./productGenerator");
 
 async function addProducts(page) {
 
-  const filePath = path.join(__dirname, "..", "data", "products.json");
+  const filePath = path.join(__dirname, "..", "..", "..", "data", "products.json");
 
   let products = JSON.parse(fs.readFileSync(filePath, "utf8"));
 

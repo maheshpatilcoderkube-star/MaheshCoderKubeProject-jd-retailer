@@ -18,8 +18,8 @@ if (apiKey) {
  */
 async function generateDescription(productName, category) {
   if (!genAI) {
-      console.warn("⚠ GEMINI_API_KEY is missing in .env file. Returning default description.");
-      return `${productName} is a premium product in the ${category} category.`;
+    console.warn("⚠ GEMINI_API_KEY is missing in .env file. Returning default description.");
+    return `${productName} is a premium product in the ${category} category.`;
   }
 
   try {
@@ -36,7 +36,7 @@ async function generateDescription(productName, category) {
     const result = await model.generateContent(prompt);
     const response = await result.response;
     let text = response.text().trim();
-    
+
     // Clean up any potential markdown or quotes the AI might still include
     text = text.replace(/^["']|["']$/g, '').trim();
 

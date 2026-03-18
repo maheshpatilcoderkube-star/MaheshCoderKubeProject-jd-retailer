@@ -1,4 +1,4 @@
-const generateProducts = require("./helpers/productGenerator");
+const generateProducts = require("./helpers/product/myproduct/productGenerator");
 const fs = require("fs");
 const path = require("path");
 
