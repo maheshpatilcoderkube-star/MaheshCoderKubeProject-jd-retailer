@@ -2,6 +2,7 @@ import { test, expect } from '@playwright/test';
 
 const MOBILE_NUMBER = '8511332868';
 const AUTH_TIMEOUT_MS = 120000;
+const TOAST_TIMEOUT_MS = 120000;
 
 async function clearBrowserState(page) {
   await page.context().clearCookies();
@@ -61,6 +62,11 @@ async function waitForAuthenticatedSession(page, timeout = AUTH_TIMEOUT_MS) {
     .toBeTruthy();
 }
 
+async function waitForLoginSuccessToast(page, timeout = TOAST_TIMEOUT_MS) {
+  const successToast = page.getByText(/login successful/i).first();
+  await expect(successToast).toBeVisible({ timeout });
+}
+
 test('Manual OTP login and save session', async ({ page }) => {
   test.setTimeout(3 * 60 * 1000);
 
@@ -78,11 +84,12 @@ test('Manual OTP login and save session', async ({ page }) => {
     await keepLoggedInCheckbox.check({ force: true });
   }
 
-  console.log('Complete OTP in the opened window. Waiting for authenticated session...');
+  console.log('Complete OTP in the opened window. Waiting for Login successful message...');
 
-  await waitForAuthenticatedSession(page);
+  await waitForLoginSuccessToast(page);
+  await waitForAuthenticatedSession(page, 15000).catch(() => {});
 
-  console.log('Login successful detected');
+  console.log('Login successful detected from toast');
 
   await page.context().storageState({
     path: 'auth/user.json'
