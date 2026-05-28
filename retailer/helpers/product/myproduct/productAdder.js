@@ -5,8 +5,38 @@ const getRandomProductName = require("./productNames");
 const downloadImage = require("../../imageDownloader");
 const generateProducts = require("./productGenerator");
 
-async function addProducts(page) {
+async function selectDropdownOption(page, containerSelector, optionText) {
+  await page.locator(containerSelector).click({ timeout: 5000 });
+  await page.waitForSelector('.select2-results__option', { state: 'visible', timeout: 5000 });
+  await page.waitForTimeout(500);
+  
+  const options = page.locator('.select2-results__option');
+  const texts = await options.allTextContents();
+  let matchedIndex = -1;
+  const cleanSearch = optionText.replace(/[^a-zA-Z0-9]/g, '').toUpperCase();
+  
+  for (let i = 0; i < texts.length; i++) {
+    const text = texts[i] || "";
+    const cleanText = text.replace(/[^a-zA-Z0-9]/g, '').toUpperCase();
+    if (cleanText === cleanSearch || (cleanText && cleanSearch && (cleanText.includes(cleanSearch) || cleanSearch.includes(cleanText)))) {
+      matchedIndex = i;
+      break;
+    }
+  }
+  
+  if (matchedIndex !== -1) {
+    const el = options.nth(matchedIndex);
+    await el.scrollIntoViewIfNeeded({ timeout: 2000 }).catch(() => {});
+    await el.click({ force: true, timeout: 5000 });
+  } else {
+    // fallback
+    const el = page.locator('.select2-results__option', { hasText: optionText }).last();
+    await el.scrollIntoViewIfNeeded({ timeout: 2000 }).catch(() => {});
+    await el.click({ force: true, timeout: 5000 });
+  }
+}
 
+async function addProducts(page, maxProducts = Infinity) {
   const filePath = path.join(__dirname, "..", "..", "..", "data", "products.json");
 
   let products = JSON.parse(fs.readFileSync(filePath, "utf8"));
@@ -17,7 +47,8 @@ async function addProducts(page) {
     products = JSON.parse(fs.readFileSync(filePath, "utf8"));
   }
 
-  while (products.length > 0 && !page.isClosed()) {
+  let addedCount = 0;
+  while (products.length > 0 && !page.isClosed() && addedCount < maxProducts) {
     const product = products[0];
     console.log(`Adding product for category: ${product.category}`);
 
@@ -28,8 +59,8 @@ async function addProducts(page) {
       try {
         console.log(`Attempt ${attempt} for ${product.category}`);
 
-        await page.goto("https://retailer.jdwebnship.com/dashboard", {
-          waitUntil: "networkidle"
+        await page.goto("https://rtstage.jdwebnship.com/dashboard", {
+          waitUntil: "domcontentloaded"
         });
 
         // ---------------- NAVIGATION ----------------
@@ -48,14 +79,14 @@ async function addProducts(page) {
             await page.getByRole("link", { name: /my product/i }).click();
           } catch (navError) {
             console.log("Sidebar navigation failed, trying direct redirection...");
-            await page.goto("https://retailer.jdwebnship.com/my-product", { waitUntil: "networkidle" });
+            await page.goto("https://rtstage.jdwebnship.com/my-product", { waitUntil: "domcontentloaded" });
           }
         }
 
-        await page.waitForLoadState("networkidle");
+        await page.waitForLoadState("domcontentloaded");
 
         if (!page.url().includes("/my-product")) {
-          await page.goto("https://retailer.jdwebnship.com/my-product", { waitUntil: "networkidle" });
+          await page.goto("https://rtstage.jdwebnship.com/my-product", { waitUntil: "domcontentloaded" });
         }
 
         await page.getByRole("link", { name: "Add Product" }).click();
@@ -92,11 +123,9 @@ async function addProducts(page) {
         }
 
         // ---------------- CATEGORY ----------------
-        const categoryText = product.category.trim().toUpperCase();
-        await page.locator('#select2-subCategory-container').click();
-        await page.waitForSelector('.select2-results__option', { state: 'visible' });
-        await page.locator('.select2-results__option', { hasText: categoryText }).last().click();
-
+        const categoryText = product.category.trim();
+        await selectDropdownOption(page, '#select2-subCategory-container', categoryText);
+        
         const confirmButton = page.getByRole('button', { name: /yes, add it/i });
         if (await confirmButton.isVisible().catch(() => false)) {
           await confirmButton.click();
@@ -121,9 +150,7 @@ async function addProducts(page) {
 
         // ---------------- BRAND ----------------
         console.log(`Selecting brand: ${product.brand}`);
-        await page.locator('#select2-kt_ecommerce_add_product_brand_select-container').click();
-        await page.waitForSelector('.select2-results__option', { state: 'visible' });
-        await page.locator('.select2-results__option', { hasText: product.brand }).last().click();
+        await selectDropdownOption(page, '#select2-kt_ecommerce_add_product_brand_select-container', product.brand);
 
         // ---------------- QUALITY ----------------
         const qualitySection = page.locator("text=Quality").locator("..");
@@ -170,6 +197,8 @@ async function addProducts(page) {
       products.shift();
       fs.writeFileSync(filePath, JSON.stringify(products, null, 2));
     }
+
+    addedCount += 1;
   }
 }
 

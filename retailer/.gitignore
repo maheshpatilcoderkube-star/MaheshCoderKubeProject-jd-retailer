@@ -1,0 +1,11 @@
+node_modules/
+.env
+auth/
+temp/
+test-results/
+playwright-report/
+npx/
+*.log
+*.tmp
+.DS_Store
+inspect-login.js

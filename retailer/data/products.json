@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "category": "Tshirts",
+    "name": "Vintage Graphic Streetwear Tee",
+    "description": "Embrace iconic retro vibes with our Vintage Graphic Streetwear Tee, designed to set your urban style apart. Featuring unique, eye-catching graphics on a supremely comfortable fabric, this premium t-shirt offers both distinctive flair and everyday wearability. Perfect for expressing your individuality, it's the ultimate addition to your contemporary streetwear collection.",
+    "price": 1500,
+    "qty": 30,
+    "brand": "Puma"
+  },
+  {
+    "category": "Shirts",
+    "name": "Heavyweight Flannel Plaid Shirt",
+    "description": "Embrace timeless comfort and rugged durability with our Heavyweight Flannel Plaid Shirt. This premium flannel piece combines classic plaid styling with substantial warmth, making it your go-to versatile essential for any season or occasion.",
+    "price": 4000,
+    "qty": 10,
+    "brand": "Puma"
+  },
+  {
+    "category": "BAGS",
+    "name": "Sleek Professional Briefcase",
+    "description": "Command attention and elevate your daily carry with the Sleek Professional Briefcase, meticulously designed for the discerning business professional. This durable, sophisticated bag expertly organizes and protects your laptop, documents, and essentials, making every commute and meeting effortlessly efficient.",
+    "price": 1500,
+    "qty": 50,
+    "brand": "Reebok"
+  }
+]
